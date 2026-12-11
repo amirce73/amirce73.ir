@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="29" fill="#0C2340" stroke="#38BDF8" stroke-width="2.5"/>
+  <circle cx="32" cy="32" r="23" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="3 2" opacity=".7"/>
+  <polygon points="32,12 46,24 41,44 23,44 18,24" fill="#0EA5E9" fill-opacity=".22" stroke="#38BDF8" stroke-width="2"/>
+  <path d="M32 17L41 26L32 45L23 26Z" fill="#38BDF8" fill-opacity=".35" stroke="#E0F2FE" stroke-width="1.6"/>
+  <circle cx="32" cy="29" r="4" fill="#F8FAFC"/>
+  <text x="32" y="54" text-anchor="middle" fill="#BAE6FD" font-family="sans-serif" font-size="6.8" font-weight="700" letter-spacing=".8">SUT</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Real-Time OpenCV Vision Toolkit Multi-Mode Computer Vision Preview">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#080C18"/>
+    </linearGradient>
+    <radialGradient id="amberBlue" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#F59E0B" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid3" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg3)"/>
+  <rect width="800" height="500" fill="url(#grid3)"/>
+  <rect width="800" height="500" fill="url(#amberBlue)"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="752" height="38" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#334155" stroke-opacity="0.6"/>
+  <circle cx="44" cy="39" r="5" fill="#38BDF8"/>
+  <text x="60" y="43" fill="#E2E8F0" font-family="'Space Grotesk', system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="0.5">REAL-TIME OPENCV VISION TOOLKIT · 5-MODE OOP ENGINE</text>
+  <rect x="576" y="28" width="188" height="22" rx="6" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.45"/>
+  <text x="670" y="43" text-anchor="middle" fill="#FBBF24" font-family="Consolas, monospace" font-size="10.5" font-weight="600">GPU-FREE · 60+ FPS CPU</text>
+
+  <!-- Quadrant 1: Motion Security (Background Subtraction) -->
+  <rect x="24" y="72" width="368" height="194" rx="12" fill="#090E1A" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="42" y="96" fill="#34D399" font-family="Consolas, monospace" font-size="11" font-weight="700">[1] MOTION SECURITY · Gaussian BgSub</text>
+  <!-- Moving target contour & bounding box -->
+  <rect x="114" y="116" width="174" height="122" rx="4" fill="#10B981" fill-opacity="0.08" stroke="#10B981" stroke-width="1.8" stroke-dasharray="6 3"/>
+  <path d="M 164 222 C 166 184, 178 164, 200 162 C 222 164, 234 184, 236 222 Z" fill="#10B981" fill-opacity="0.22" stroke="#34D399" stroke-width="1.5"/>
+  <circle cx="200" cy="142" r="14" fill="#10B981" fill-opacity="0.25" stroke="#34D399" stroke-width="1.5"/>
+  <text x="122" y="132" fill="#6EE7B7" font-family="Consolas, monospace" font-size="9.5">ΔCONT_AREA: 4280px · TRACKING</text>
+
+  <!-- Quadrant 2: Virtual Painter (HSV Color Segmentation + Moments) -->
+  <rect x="408" y="72" width="368" height="194" rx="12" fill="#090E1A" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="426" y="96" fill="#38BDF8" font-family="Consolas, monospace" font-size="11" font-weight="700">[2] VIRTUAL PAINTER · HSV Moments</text>
+  <!-- Smooth Neon Stroke in Air -->
+  <path d="M 448 216 C 484 130, 548 128, 578 182 C 606 232, 668 220, 712 144" fill="none" stroke="#22D3EE" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="712" cy="144" r="14" fill="#22D3EE" fill-opacity="0.2" stroke="#22D3EE" stroke-width="1.8"/>
+  <line x1="702" y1="144" x2="722" y2="144" stroke="#F8FAFC" stroke-width="1.2"/>
+  <line x1="712" y1="134" x2="712" y2="154" stroke="#F8FAFC" stroke-width="1.2"/>
+  <text x="426" y="248" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">Centroid (cx=M10/M00, cy=M01/M00) · HSV Mask</text>
+
+  <!-- Quadrant 3: Live Face Detection (Haar Cascade) -->
+  <rect x="24" y="282" width="368" height="194" rx="12" fill="#090E1A" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="42" y="306" fill="#FBBF24" font-family="Consolas, monospace" font-size="11" font-weight="700">[3] HAAR CASCADE · Live Face Matrix</text>
+  <rect x="148" y="322" width="116" height="116" rx="8" fill="#F59E0B" fill-opacity="0.07" stroke="#F59E0B" stroke-width="1.8"/>
+  <!-- Haar feature rectangles -->
+  <rect x="168" y="352" width="32" height="14" fill="#F8FAFC" fill-opacity="0.22" stroke="#FBBF24" stroke-width="1"/>
+  <rect x="212" y="352" width="32" height="14" fill="#F8FAFC" fill-opacity="0.22" stroke="#FBBF24" stroke-width="1"/>
+  <rect x="196" y="366" width="20" height="30" fill="#0F172A" stroke="#FBBF24" stroke-width="1"/>
+  <path d="M 184 412 Q 206 424 228 412" fill="none" stroke="#FBBF24" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="42" y="460" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">Integral Image Cascade · Edge-Ready (RPi)</text>
+
+  <!-- Quadrant 4: Live Sketch & Monochrome (Canny Edge + Threshold) -->
+  <rect x="408" y="282" width="368" height="194" rx="12" fill="#090E1A" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="426" y="306" fill="#A5B4FC" font-family="Consolas, monospace" font-size="11" font-weight="700">[4/5] LIVE SKETCH · Canny &amp; Grayscale</text>
+  <!-- Geometric Canny Edge Wireframe Cube/Polyhedron -->
+  <g transform="translate(592, 378)" stroke="#E2E8F0" stroke-width="1.5" fill="none">
+    <polygon points="0,-50 48,-24 48,28 0,54 -48,28 -48,-24" stroke="#A5B4FC" stroke-width="1.8"/>
+    <line x1="0" y1="-50" x2="0" y2="4"/>
+    <line x1="48" y1="28" x2="0" y2="4"/>
+    <line x1="-48" y1="28" x2="0" y2="4"/>
+    <polygon points="0,-28 26,-14 26,16 0,30 -26,16 -26,-14" stroke="#38BDF8" stroke-dasharray="3 3"/>
+  </g>
+  <text x="426" y="460" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">cv2.Canny() + Adaptive Inverse Threshold</text>
+</svg>
+

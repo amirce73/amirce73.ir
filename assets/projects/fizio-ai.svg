@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="FizioAi In-Browser Biomechanics and Clinical Tele-Rehabilitation Preview">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#08131E"/>
+      <stop offset="100%" stop-color="#090D1A"/>
+    </linearGradient>
+    <radialGradient id="emeraldGlow" cx="34%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.19"/>
+      <stop offset="60%" stop-color="#06B6D4" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid2" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <rect width="800" height="500" fill="url(#grid2)"/>
+  <rect width="800" height="500" fill="url(#emeraldGlow)"/>
+
+  <!-- Header Bar -->
+  <rect x="24" y="20" width="752" height="38" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#334155" stroke-opacity="0.6"/>
+  <circle cx="44" cy="39" r="5" fill="#10B981"/>
+  <text x="60" y="43" fill="#E2E8F0" font-family="'Space Grotesk', system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="0.5">FIZIOAI (توان‌یار AI) · EDGE-AI TELE-REHABILITATION</text>
+  <rect x="556" y="28" width="208" height="22" rx="6" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="660" y="43" text-anchor="middle" fill="#34D399" font-family="Consolas, monospace" font-size="10.5" font-weight="600">100% IN-BROWSER · 0-UPLOAD</text>
+
+  <!-- Left Kinematic Canvas: 21-Point 3D Hand Skeleton & Lref -->
+  <rect x="24" y="72" width="430" height="404" rx="14" fill="#090F1B" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="44" y="100" fill="#64748B" font-family="Consolas, monospace" font-size="10.5">MEDIAPIPE 21-NODE 3D KINEMATICS · OneEuroFilter</text>
+
+  <!-- Pacing Guide Sine Ring around Wrist -->
+  <circle cx="235" cy="390" r="36" fill="none" stroke="#10B981" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="235" cy="390" r="24" fill="#10B981" fill-opacity="0.08" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.4"/>
+
+  <!-- 21-Point Hand Skeleton Edges -->
+  <g stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" opacity="0.85">
+    <!-- Thumb: 0-1-2-3-4 -->
+    <path d="M 235 390 L 182 356 L 148 310 L 136 266 L 154 226" fill="none"/>
+    <!-- Index: 0-5-6-7-8 (Pinch arc toward 4) -->
+    <path d="M 235 390 L 194 274 L 180 220 L 174 184 L 170 208" fill="none"/>
+    <!-- Middle: 0-9-10-11-12 -->
+    <path d="M 235 390 L 235 262 L 235 200 L 235 156 L 235 122" fill="none"/>
+    <!-- Ring: 0-13-14-15-16 -->
+    <path d="M 235 390 L 274 272 L 284 214 L 292 172 L 298 140" fill="none"/>
+    <!-- Pinky: 0-17-18-19-20 -->
+    <path d="M 235 390 L 310 292 L 328 244 L 340 208 L 350 180" fill="none"/>
+    <!-- Palm MCP transverse arch: 5-9-13-17 -->
+    <path d="M 194 274 L 235 262 L 274 272 L 310 292" fill="none" stroke-opacity="0.5" stroke-width="1.6"/>
+  </g>
+
+  <!-- Highlight Lref Reference Vector (Node 0 -> Node 9) -->
+  <line x1="235" y1="390" x2="235" y2="262" stroke="#F59E0B" stroke-width="3" stroke-dasharray="5 3"/>
+  <rect x="246" y="316" width="88" height="20" rx="4" fill="#050811" stroke="#F59E0B" stroke-opacity="0.7"/>
+  <text x="290" y="330" text-anchor="middle" fill="#FBBF24" font-family="Consolas, monospace" font-size="10.5">Lref (0→9)</text>
+
+  <!-- Highlight Pinch Detection (Node 4 <-> Node 8 < 20% Lref) -->
+  <line x1="154" y1="226" x2="170" y2="208" stroke="#10B981" stroke-width="2.5"/>
+  <circle cx="162" cy="217" r="22" fill="#10B981" fill-opacity="0.18" stroke="#10B981" stroke-dasharray="3 3"/>
+  <rect x="44" y="152" width="120" height="22" rx="5" fill="#064E3B" fill-opacity="0.75" stroke="#10B981"/>
+  <text x="104" y="167" text-anchor="middle" fill="#6EE7B7" font-family="Consolas, monospace" font-size="10" font-weight="700">PINCH &lt; 0.20 Lref ✓</text>
+
+  <!-- 21 Landmark Nodes -->
+  <g fill="#050811" stroke="#34D399" stroke-width="2.2">
+    <circle cx="235" cy="390" r="6" fill="#F59E0B" stroke="#FDE68A"/>
+    <circle cx="182" cy="356" r="4"/><circle cx="148" cy="310" r="4"/><circle cx="136" cy="266" r="4"/><circle cx="154" cy="226" r="5.5" fill="#10B981"/>
+    <circle cx="194" cy="274" r="4.5"/><circle cx="180" cy="220" r="4"/><circle cx="174" cy="184" r="4"/><circle cx="170" cy="208" r="5.5" fill="#10B981"/>
+    <circle cx="235" cy="262" r="5.5" fill="#F59E0B"/><circle cx="235" cy="200" r="4"/><circle cx="235" cy="156" r="4"/><circle cx="235" cy="122" r="4.5"/>
+    <circle cx="274" cy="272" r="4.5"/><circle cx="284" cy="214" r="4"/><circle cx="292" cy="172" r="4"/><circle cx="298" cy="140" r="4.5"/>
+    <circle cx="310" cy="292" r="4.5"/><circle cx="328" cy="244" r="4"/><circle cx="340" cy="208" r="4"/><circle cx="350" cy="180" r="4.5"/>
+  </g>
+
+  <!-- FSM State Strip at Bottom of Left Viewport -->
+  <rect x="40" y="438" width="398" height="24" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="239" y="454" text-anchor="middle" fill="#38BDF8" font-family="Consolas, monospace" font-size="10">FSM: REST → DESCENDING → [INFLECTION] → ASCENDING → COUNTED</text>
+
+  <!-- Right Top: 3 Parallel Web Workers Architecture -->
+  <rect x="470" y="72" width="306" height="206" rx="14" fill="#090F1B" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="490" y="100" fill="#E2E8F0" font-family="'Space Grotesk', system-ui, sans-serif" font-size="13" font-weight="600">MULTITHREADED WEB WORKERS</text>
+
+  <!-- Worker 1 -->
+  <rect x="490" y="114" width="266" height="44" rx="8" fill="#0F172A" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="504" y="132" fill="#34D399" font-family="Consolas, monospace" font-size="11" font-weight="700">hand.worker.ts</text>
+  <text x="504" y="148" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">21-pt 3D · GPU→CPU Fallback</text>
+
+  <!-- Worker 2 -->
+  <rect x="490" y="166" width="266" height="44" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
+  <text x="504" y="184" fill="#38BDF8" font-family="Consolas, monospace" font-size="11" font-weight="700">face.worker.ts</text>
+  <text x="504" y="200" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">478 Landmarks · SSI &amp; Jaw ROM</text>
+
+  <!-- Worker 3 -->
+  <rect x="490" y="218" width="266" height="44" rx="8" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45"/>
+  <text x="504" y="236" fill="#A5B4FC" font-family="Consolas, monospace" font-size="11" font-weight="700">optical.worker.ts</text>
+  <text x="504" y="252" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">OpenCV WASM Farneback Flow</text>
+
+  <!-- Right Bottom: Speech DAF + Offline IndexedDB + 10Hz Telemetry -->
+  <rect x="470" y="292" width="306" height="184" rx="14" fill="#090F1B" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="490" y="320" fill="#E2E8F0" font-family="'Space Grotesk', system-ui, sans-serif" font-size="13" font-weight="600">SPEECH DAF &amp; DELTA TELEMETRY</text>
+
+  <!-- Audio Waveform (Silero VAD + 120ms DAF) -->
+  <path d="M 492 360 L 506 360 L 512 342 L 518 376 L 524 334 L 530 382 L 536 346 L 542 370 L 548 358 L 566 358 L 572 340 L 578 378 L 584 336 L 590 374 L 596 360 L 620 360"
+        fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="634" y="355" fill="#22D3EE" font-family="Consolas, monospace" font-size="10.5" font-weight="700">DAF 120ms</text>
+  <text x="634" y="370" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">Silero VAD</text>
+
+  <g font-family="Consolas, monospace" font-size="10.5">
+    <text x="490" y="406" fill="#94A3B8">Mirror Therapy Mode</text>
+    <text x="756" y="406" text-anchor="end" fill="#34D399">x' = 1 − x ✓</text>
+
+    <text x="490" y="430" fill="#94A3B8">Model Cache (IndexedDB)</text>
+    <text x="756" y="430" text-anchor="end" fill="#38BDF8">Offline-First</text>
+
+    <text x="490" y="454" fill="#94A3B8">10Hz Delta Sync (DRF)</text>
+    <text x="756" y="454" text-anchor="end" fill="#A5B4FC">&lt; 20 KB / sess</text>
+  </g>
+</svg>
+

@@ -1,597 +1,1397 @@
 <!doctype html>
-<html class="no-js" lang="en">
+<html lang="en" dir="ltr" data-theme="dark">
 
 <head>
-    <meta charset="utf-8">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!--====== Title ======-->
-    <title>AMIRCE73</title>
+  <title>Amir Mahdi Davoudi — AI &amp; Full-Stack Software Engineer</title>
+  <meta name="description"
+    content="Personal portfolio of Amir Mahdi Davoudi (amirce73): Software Engineer at Hamkaran System (.NET/C#), OpenCV AI Engineer at AIVecto (Germany), Full-Stack Developer at Footballit &amp; KiBehtar, Computer Engineering at University of Isfahan.">
+  <meta name="author" content="Amir Mahdi Davoudi">
+  <meta name="theme-color" content="#050811">
 
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Open Graph (Local Relative Paths — Zero External Resources) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Amir Mahdi Davoudi — AI &amp; Full-Stack Software Engineer">
+  <meta property="og:description"
+    content="Software Engineer at Hamkaran System (.NET/C#) · OpenCV AI Engineer at AIVecto (Germany) · Harvard CS50 &amp; ICPC Sharif Honoree.">
+  <meta property="og:image" content="assets/images/profile-800.jpg">
 
-    <!--====== Favicon Icon ======-->
-    <link rel="shortcut icon" href="assets/images/logo.png" type="image/png">
+  <!-- Local Favicon -->
+  <link rel="icon" href="assets/images/logo-sm.webp" type="image/webp">
+  <link rel="apple-touch-icon" href="assets/images/logo.png">
 
-    <!--====== Slick CSS ======-->
-    <link rel="stylesheet" href="assets/css/animate.css">
+  <!-- Preload Primary Local Fonts for Instant First Paint -->
+  <link rel="preload" href="assets/fonts/Vazirmatn-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/SpaceGrotesk-Variable.woff2" as="font" type="font/woff2" crossorigin>
 
-    <!--====== LineIcons CSS ======-->
-    <link rel="stylesheet" href="assets/css/lineicons.css">
-
-    <!--====== Bootstrap CSS ======-->
-    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-
-    <!-- fa_solid library font awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons-font@v9/font/simple-icons.min.css">
-
-    <!--====== Default CSS ======-->
-    <link rel="stylesheet" href="assets/css/default.css">
-
-    <!--====== Style CSS ======-->
-    <link rel="stylesheet" href="assets/css/style.css">
-
-    <link
-            rel="stylesheet"
-            href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-    />
-
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-
+  <!-- 100% Local Self-Hosted Stylesheet -->
+  <link rel="stylesheet" href="assets/css/portfolio.css">
 </head>
 
 <body>
-<!--[if IE]>
-<p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade
-    your browser</a> to improve your experience and security.</p>
-<![endif]-->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-<!--====== PRELOADER PART START ======-->
+  <!-- ==================== STICKY MINIMAL NAVIGATION ==================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Amir Mahdi Davoudi Home">
+        <img src="assets/images/logo-sm.webp" alt="amirce73 brand logo" class="brand-logo" width="36" height="36">
+        <span class="brand-name ltr-inline">amirce73<span class="brand-dot">.ir</span></span>
+      </a>
 
-
-<!--====== PRELOADER PART ENDS ======-->
-
-
-<!--====== HEADER PART START ======-->
-
-<section class="header_area">
-    <div class="header_navbar">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <nav class="navbar navbar-expand-lg">
-                        <a class="navbar-brand" href="index.html">
-                            <img src="assets/images/logo.png" alt="Logo">
-                        </a>
-                        <button class="navbar-toggler" type="button" data-toggle="collapse"
-                                data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                                aria-expanded="false" aria-label="Toggle navigation">
-                            <span class="toggler-icon"></span>
-                            <span class="toggler-icon"></span>
-                            <span class="toggler-icon"></span>
-                        </button>
-
-                        <div class="collapse navbar-collapse sub-menu-bar" id="navbarSupportedContent">
-                            <ul id="nav" class="navbar-nav ml-auto">
-                                <li class="nav-item">
-                                    <a class="page-scroll" href="#home">
-                                        Home
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="page-scroll" href="#about">
-                                        About
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="page-scroll" href="#services">
-                                        Services
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="page-scroll" href="#experience">
-                                        Projects
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="page-scroll" href="#footer">
-                                        Contact
-                                    </a>
-                                </li>
-                            </ul>
-                        </div> <!-- navbar collapse -->
-                    </nav> <!-- navbar -->
-                </div>
-            </div> <!-- row -->
-        </div> <!-- container -->
-    </div> <!-- header navbar -->
-
-    <div id="home" class="header_hero">
-        <ul class="header_social d-none d-lg-block">
-            <li><a href="https://t.me/amirce73"><i class="lni lni-telegram-original"></i></a></li>
-            <li><a href="https://instagram.com/amirce73"><i class="lni lni-instagram-filled"></i></a></li>
-            <li><a href="https://www.linkedin.com/in/amirmahdi-davoudi-19693b231/"><i
-                    class="lni lni-linkedin-original"></i></a></li>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#showcase" class="nav-link" data-i18n="nav.showcase">Overview</a></li>
+          <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#certificates" class="nav-link" data-i18n="nav.certificates">Certificates</a></li>
+          <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
         </ul>
-        <div class="container">
-            <div class="row align-items-center justify-content-center justify-content-lg-between">
-                <div class="col-lg-6">
-                    <div class="header_hero_content mt-45">
-                        <h5 class="header_sub_title wow fadeInUp" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                            Hello</h5>
-                        <h2 class="header_title wow fadeInUp" data-wow-duration="1.3s" data-wow-delay="0.5s">WellCome to
-                            my personal website</h2>
-                        <br>
-                        <h4 class="spc-span 1wow fadeInUp" data-wow-duration="1.3s" data-wow-delay="0.8s">I'll post my
-                            entire <span style="color: red; font-size: 27px; font-weight: bold"> resume </span> here
-                        </h4>
-                        <br>
-                        <a href="#certificates-slider" class="button_spc button_spc--border in">
-                            CERTIFICATES </a>
-                        <br>
-                        <br>
-                        <h4 class="spc-span 1wow fadeInUp" data-wow-duration="1.3s" data-wow-delay="0.8s">I'll post my
-                            entire <span style="color: red; font-size: 25px; font-weight: bold"> projects </span> here
-                        </h4>
-                        <br>
-                        <a href="#experience" class="button_spc button_spc--border in" id="a-p">
-                            PROJECTS </a>
-                    </div> <!-- header hero content -->
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="langToggle" aria-label="Switch language between English and Persian">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+          <span id="langLabel">فارسی</span>
+        </button>
+
+        <button type="button" class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle dark and light theme">
+          <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="navLinks">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO (PROFILE PHOTO + 3 STATEMENTS + IMMEDIATE WORK EXPERIENCE) ==================== -->
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
+      <canvas id="neuralCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-layout">
+        <!-- LEFT COLUMN: Profile Photo + The 3 Required Statements Directly Under Photo -->
+        <div class="hero-identity-col">
+          <div class="profile-ring-outer">
+            <div class="profile-ring-inner">
+              <picture>
+                <source media="(max-width: 600px)" srcset="assets/images/profile-480.webp" type="image/webp">
+                <source srcset="assets/images/profile-800.webp" type="image/webp">
+                <img src="assets/images/profile-800.jpg" alt="Amir Mahdi Davoudi — AI and Software Engineer Portrait"
+                  class="profile-photo" width="230" height="230">
+              </picture>
+            </div>
+          </div>
+
+          <!-- Requirement 2: Three Concise Statements Directly Below Photo with Logos -->
+          <ul class="identity-statements" aria-label="Core professional highlights">
+            <li class="identity-item">
+              <span class="brand-mark-box sm">
+                <img src="assets/logos/hamkaran.webp" alt="Hamkaran System logo" width="26" height="26">
+              </span>
+              <span data-i18n-html="hero.stmt1">
+                I am a Software Engineer at <strong class="co-name">Hamkaran System</strong> (Backend — <strong
+                  class="skill">.NET</strong> / <strong class="skill">C#</strong>).
+              </span>
+            </li>
+
+            <li class="identity-item">
+              <span class="brand-mark-box sm">
+                <img src="assets/logos/aivecto.webp" alt="AIVecto logo" width="26" height="26">
+              </span>
+              <span data-i18n-html="hero.stmt2">
+                I am an <strong class="skill">OpenCV</strong> <strong class="skill">AI</strong> Engineer at <strong
+                  class="co-name">AIVecto</strong>, a German company.
+              </span>
+            </li>
+
+            <li class="identity-item">
+              <span class="dual-logo-stack" aria-hidden="true">
+                <img src="assets/logos/harvard.svg" alt="Harvard University emblem" width="28" height="28">
+                <img src="assets/logos/sharif.svg" alt="Sharif University of Technology emblem" width="28" height="28">
+              </span>
+              <span data-i18n-html="hero.stmt3">
+                I hold credentials from <strong class="co-name">Harvard University</strong> and <strong
+                  class="co-name">Sharif University of Technology</strong>.
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- RIGHT COLUMN: Name, Typed Role, Locations, LinkedIn/CTAs & Above-the-Fold Career Snapshot -->
+        <div class="hero-main-col">
+          <div class="status-row">
+            <span class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.status">Open to Full-Time AI &amp; Full-Stack Roles</span>
+            </span>
+            <span class="loc-group" aria-label="Work locations">
+              <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
+                  data-i18n="loc.isfahan">Isfahan</span></span>
+              <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
+                  data-i18n="loc.tehran">Tehran</span></span>
+              <span class="loc-pill"><img src="assets/logos/tech/loc-germany.svg" alt="" width="14" height="14"><span
+                  data-i18n="loc.germany">Germany (Remote)</span></span>
+            </span>
+          </div>
+
+          <div>
+            <h1 id="hero-heading" class="hero-title">
+              <span class="gradient-text" data-i18n="hero.name">Amir Mahdi Davoudi</span>
+            </h1>
+          </div>
+
+          <div class="typed-bar" aria-live="polite">
+            <span aria-hidden="true">&gt;_</span>
+            <span id="typedText">AI &amp; OpenCV Vision Engineer</span>
+            <span class="typed-cursor" aria-hidden="true"></span>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="hero.ctaProjects">Explore Projects</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#experience" class="btn btn-secondary" data-i18n="hero.ctaExperience">Full Experience</a>
+            <a href="https://www.linkedin.com/in/amirmahdi-davoudi/" target="_blank" rel="noopener noreferrer"
+              class="social-pill">
+              <img src="assets/logos/linkedin.svg" alt="LinkedIn logo" width="17" height="17">
+              <span class="ltr-inline">LinkedIn</span>
+            </a>
+            <a href="https://github.com/amirce73" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <img src="assets/logos/github.svg" alt="GitHub logo" width="17" height="17">
+              <span class="ltr-inline">GitHub</span>
+            </a>
+            <a href="https://t.me/amirce73" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <img src="assets/logos/telegram.svg" alt="Telegram logo" width="17" height="17">
+              <span class="ltr-inline">Telegram</span>
+            </a>
+          </div>
+
+          <!-- Requirement 5: Work Experience Immediately Visible Above the Fold -->
+          <div class="career-strip-box" aria-label="Active work experience summary">
+            <div class="career-strip-head">
+              <span data-i18n="hero.careerHead">Active Work Experience · Snapshot</span>
+              <a href="#experience" class="cert-link" data-i18n="hero.careerAll">Details ↓</a>
+            </div>
+            <div class="career-strip-grid">
+              <a href="#experience" class="career-pill">
+                <span class="brand-mark-box sm"><img src="assets/logos/hamkaran.webp" alt="Hamkaran System" width="26"
+                    height="26"></span>
+                <span class="career-pill-info">
+                  <strong class="career-pill-co" data-i18n="career.1.co">Hamkaran System</strong>
+                  <span class="career-pill-role" data-i18n="career.1.role">Backend · .NET / C#</span>
+                  <span class="career-pill-meta" data-i18n="career.1.meta">Tehran · Sep 2026 – Present</span>
+                </span>
+              </a>
+
+              <a href="#experience" class="career-pill">
+                <span class="brand-mark-box sm"><img src="assets/logos/aivecto.webp" alt="AIVecto" width="26"
+                    height="26"></span>
+                <span class="career-pill-info">
+                  <strong class="career-pill-co" data-i18n="career.2.co">AIVecto</strong>
+                  <span class="career-pill-role" data-i18n="career.2.role">AI Engineer · OpenCV</span>
+                  <span class="career-pill-meta" data-i18n="career.2.meta">Germany (Remote) · Sep 2026</span>
+                </span>
+              </a>
+
+              <a href="#experience" class="career-pill">
+                <span class="brand-mark-box sm light-pill"><img src="assets/logos/footballit.webp" alt="Footballit"
+                    width="26" height="26"></span>
+                <span class="career-pill-info">
+                  <strong class="career-pill-co" data-i18n="career.3.co">Footballit</strong>
+                  <span class="career-pill-role" data-i18n="career.3.role">Full-Stack · React + .NET</span>
+                  <span class="career-pill-meta" data-i18n="career.3.meta">Isfahan · Jul 2026 – Present</span>
+                </span>
+              </a>
+
+              <a href="#experience" class="career-pill">
+                <span class="brand-mark-box sm"><img src="assets/logos/kibehtar.webp" alt="KiBehtar" width="26"
+                    height="26"></span>
+                <span class="career-pill-info">
+                  <strong class="career-pill-co" data-i18n="career.4.co">KiBehtar</strong>
+                  <span class="career-pill-role" data-i18n="career.4.role">Full-Stack · Django + React</span>
+                  <span class="career-pill-meta" data-i18n="career.4.meta">Isfahan · Dec 2025 – Present</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== AUTO-SCROLLING BRAND & TECH LOGO MARQUEE (Req 11 & 14) ==================== -->
+    <div class="marquee-band" aria-label="Companies, universities, and core technologies">
+      <div class="marquee-track">
+        <!-- Set 1 -->
+        <span class="marquee-chip"><img src="assets/logos/hamkaran.webp" alt="" width="22" height="22">Hamkaran
+          System</span>
+        <span class="marquee-chip"><img src="assets/logos/aivecto.webp" alt="" width="22" height="22">AIVecto ·
+          Germany</span>
+        <span class="marquee-chip"><img src="assets/logos/footballit.webp" class="light-circle" alt="" width="22"
+            height="22">Footballit</span>
+        <span class="marquee-chip"><img src="assets/logos/kibehtar.webp" alt="" width="22" height="22">KiBehtar</span>
+        <span class="marquee-chip"><img src="assets/logos/university-of-isfahan.webp" alt="" width="22"
+            height="22">University of Isfahan</span>
+        <span class="marquee-chip"><img src="assets/logos/harvard.svg" alt="" width="22" height="22">Harvard CS50</span>
+        <span class="marquee-chip"><img src="assets/logos/sharif.svg" alt="" width="22" height="22">Sharif ICPC</span>
+        <span class="marquee-chip"><img src="assets/logos/tech/python.svg" alt="" width="22" height="22">Python</span>
+        <span class="marquee-chip"><img src="assets/logos/tech/opencv.svg" alt="" width="22" height="22">OpenCV</span>
+        <span class="marquee-chip"><img src="assets/logos/tech/pytorch.svg" alt="" width="22" height="22">PyTorch</span>
+        <span class="marquee-chip"><img src="assets/logos/tech/csharp.svg" alt="" width="22" height="22">C# /
+          .NET</span>
+        <span class="marquee-chip"><img src="assets/logos/tech/django.svg" alt="" width="22" height="22">Django</span>
+        <span class="marquee-chip"><img src="assets/logos/tech/react.svg" alt="" width="22" height="22">React</span>
+        <span class="marquee-chip"><img src="assets/logos/tech/typescript.svg" alt="" width="22"
+            height="22">TypeScript</span>
+        <span class="marquee-chip"><img src="assets/logos/tech/graphql.svg" alt="" width="22" height="22">GraphQL</span>
+        <span class="marquee-chip"><img src="assets/logos/tech/azure.svg" alt="" width="22" height="22">Azure</span>
+        <!-- Set 2 (Seamless Loop Duplicate) -->
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/hamkaran.webp" alt="" width="22"
+            height="22">Hamkaran System</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/aivecto.webp" alt="" width="22"
+            height="22">AIVecto · Germany</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/footballit.webp" class="light-circle"
+            alt="" width="22" height="22">Footballit</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/kibehtar.webp" alt="" width="22"
+            height="22">KiBehtar</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/university-of-isfahan.webp" alt=""
+            width="22" height="22">University of Isfahan</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/harvard.svg" alt="" width="22"
+            height="22">Harvard CS50</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/sharif.svg" alt="" width="22"
+            height="22">Sharif ICPC</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/python.svg" alt="" width="22"
+            height="22">Python</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/opencv.svg" alt="" width="22"
+            height="22">OpenCV</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/pytorch.svg" alt="" width="22"
+            height="22">PyTorch</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/csharp.svg" alt="" width="22"
+            height="22">C# / .NET</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/django.svg" alt="" width="22"
+            height="22">Django</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/react.svg" alt="" width="22"
+            height="22">React</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/typescript.svg" alt="" width="22"
+            height="22">TypeScript</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/graphql.svg" alt="" width="22"
+            height="22">GraphQL</span>
+        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/azure.svg" alt="" width="22"
+            height="22">Azure</span>
+      </div>
+    </div>
+
+    <!-- ==================== 01. VISUAL SHOWCASE & NEON UNIVERSITY SPOTLIGHT (Req 4 & 5) ==================== -->
+    <section id="showcase" class="section section-band" aria-labelledby="showcase-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="show.eyebrow">01 · Visual Specialty Showcase &amp; Education</span>
+          <h2 id="showcase-heading" class="section-title" data-i18n="show.title">Engineering Pillars, Stack &amp;
+            University</h2>
+        </div>
+
+        <div class="showcase-grid">
+          <!-- Left: Compact Visual Pillars + Animated Counters (Zero Long Paragraphs!) -->
+          <div class="visual-card reveal">
+            <div class="stats-bar">
+              <div class="stat-tile">
+                <span class="stat-num" data-count="4" data-suffix="+">4+</span>
+                <span class="stat-label" data-i18n="show.stat1">Active Roles</span>
+              </div>
+              <div class="stat-tile">
+                <span class="stat-num" data-count="8">8</span>
+                <span class="stat-label" data-i18n="show.stat2">Shipped Projects</span>
+              </div>
+              <div class="stat-tile">
+                <span class="stat-num" data-count="3">3</span>
+                <span class="stat-label" data-i18n="show.stat3">Verified Honors</span>
+              </div>
+              <div class="stat-tile">
+                <span class="stat-num" data-count="3">3</span>
+                <span class="stat-label" data-i18n="show.stat4">Work Hubs</span>
+              </div>
+            </div>
+
+            <div class="pillar-grid">
+              <div class="pillar-tile">
+                <div class="pillar-head">
+                  <img src="assets/logos/tech/ai-brain.svg" alt="" width="26" height="26">
+                  <div>
+                    <h3 class="pillar-title" data-i18n="show.p1Title">AI &amp; Computer Vision</h3>
+                    <p class="pillar-sub" data-i18n="show.p1Sub">Medical Vision, Edge AI &amp; Tracking</p>
+                  </div>
                 </div>
-                <div class="col-lg-6 col-md-6 col-sm-7">
-                    <div class="header_hero_image mt-50 wow fadeInRightBig" data-wow-duration="1.3s"
-                         data-wow-delay="1.8s">
-                        <div class="hero-img-wrapper">
-                            <img src="assets/images/amir2.jpg" alt="hero" class="amir2">
-                        </div>
-                    </div> <!-- header hero image -->
+                <div class="tag-row">
+                  <span class="tech-pill"><img src="assets/logos/tech/python.svg" class="tech-ico" alt="">Python</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/opencv.svg" class="tech-ico" alt="">OpenCV</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/pytorch.svg" class="tech-ico"
+                      alt="">PyTorch</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/mediapipe.svg" class="tech-ico"
+                      alt="">MediaPipe</span>
                 </div>
-            </div> <!-- row -->
-        </div> <!-- container -->
-        <div class="header_hero_shape d-none d-lg-block"></div> <!-- header hero shape -->
-    </div> <!-- header hero -->
-</section>
+              </div>
 
-<!--====== HEADER PART ENDS ======-->
+              <div class="pillar-tile">
+                <div class="pillar-head">
+                  <img src="assets/logos/tech/dotnet.svg" alt="" width="26" height="26">
+                  <div>
+                    <h3 class="pillar-title" data-i18n="show.p2Title">Enterprise Backend &amp; API</h3>
+                    <p class="pillar-sub" data-i18n="show.p2Sub">Clean OOP, GraphQL &amp; REST</p>
+                  </div>
+                </div>
+                <div class="tag-row">
+                  <span class="tech-pill"><img src="assets/logos/tech/csharp.svg" class="tech-ico" alt="">C#</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/aspnet.svg" class="tech-ico" alt="">ASP.NET</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/django.svg" class="tech-ico" alt="">Django</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/java.svg" class="tech-ico" alt="">Java</span>
+                </div>
+              </div>
 
-<!--====== ABOUT PART START ======-->
+              <div class="pillar-tile">
+                <div class="pillar-head">
+                  <img src="assets/logos/tech/react.svg" alt="" width="26" height="26">
+                  <div>
+                    <h3 class="pillar-title" data-i18n="show.p3Title">Frontend, PWA &amp; Mobile</h3>
+                    <p class="pillar-sub" data-i18n="show.p3Sub">Type-Safe UI &amp; Native Android</p>
+                  </div>
+                </div>
+                <div class="tag-row">
+                  <span class="tech-pill"><img src="assets/logos/tech/react.svg" class="tech-ico" alt="">React 19</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/typescript.svg" class="tech-ico"
+                      alt="">TypeScript</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/tailwind.svg" class="tech-ico"
+                      alt="">Tailwind</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/capacitor.svg" class="tech-ico" alt="">Capacitor
+                    8</span>
+                </div>
+              </div>
 
-<section id="about" class="about_area modern_about_section">
+              <div class="pillar-tile">
+                <div class="pillar-head">
+                  <img src="assets/logos/tech/azure.svg" alt="" width="26" height="26">
+                  <div>
+                    <h3 class="pillar-title" data-i18n="show.p4Title">Data, Cloud &amp; DevOps</h3>
+                    <p class="pillar-sub" data-i18n="show.p4Sub">SQL, Caching, Search &amp; CI/CD</p>
+                  </div>
+                </div>
+                <div class="tag-row">
+                  <span class="tech-pill"><img src="assets/logos/tech/sqlserver.svg" class="tech-ico" alt="">SQL
+                    Server</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/postgresql.svg" class="tech-ico"
+                      alt="">PostgreSQL</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/redis.svg" class="tech-ico" alt="">Redis</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/azure.svg" class="tech-ico" alt="">Azure</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: University of Isfahan Spotlight (Transparent Neon Cyan Pulsing Emblem!) -->
+          <aside class="visual-card uni-spotlight-card reveal" style="--stagger: 90ms;"
+            aria-label="University Education and Credentials">
+            <div class="uni-hero-row">
+              <div class="uni-neon-wrap">
+                <picture>
+                  <source srcset="assets/logos/university-of-isfahan.webp" type="image/webp">
+                  <img src="assets/logos/university-of-isfahan.png"
+                    alt="University of Isfahan official transparent emblem" class="uni-neon-logo" width="118"
+                    height="118">
+                </picture>
+              </div>
+              <div>
+                <h3 class="uni-degree" data-i18n="edu.degree">B.Sc. in Computer Engineering</h3>
+                <p class="uni-school" data-i18n="edu.school">University of Isfahan</p>
+                <span class="uni-date" data-i18n="edu.date">Sep 2024 – Present · Academic Exemption</span>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span class="tech-pill"><img src="assets/logos/tech/algorithms.svg" class="tech-ico"
+                  alt="">Algorithms</span>
+              <span class="tech-pill"><img src="assets/logos/tech/cpp.svg" class="tech-ico" alt="">C++</span>
+              <span class="tech-pill"><img src="assets/logos/tech/c.svg" class="tech-ico" alt="">C</span>
+              <span class="tech-pill"><img src="assets/logos/tech/java.svg" class="tech-ico" alt="">Java OOP</span>
+              <span class="tech-pill"><img src="assets/logos/tech/python.svg" class="tech-ico" alt="">Python AI</span>
+            </div>
+
+            <div class="credentials-mini-strip">
+              <a href="#certificates" class="cred-mini-badge">
+                <img src="assets/logos/harvard.svg" alt="Harvard University" width="32" height="32">
+                <div>
+                  <strong data-i18n="edu.cred1Title">Harvard CS50</strong>
+                  <span data-i18n="edu.cred1Sub">CS50x &amp; CS50 Python</span>
+                </div>
+              </a>
+              <a href="#certificates" class="cred-mini-badge">
+                <img src="assets/logos/sharif.svg" alt="Sharif University of Technology" width="32" height="32">
+                <div>
+                  <strong data-i18n="edu.cred2Title">ICPC · Sharif Univ.</strong>
+                  <span data-i18n="edu.cred2Sub">2025 Regional Honoree</span>
+                </div>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 02. WORK EXPERIENCE (PROGRESSIVE TIMELINE + COMPANY & TECH LOGOS) ==================== -->
+    <section id="experience" class="section" aria-labelledby="exp-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="exp.eyebrow">02 · Professional Career</span>
+          <h2 id="exp-heading" class="section-title" data-i18n="exp.title">Work Experience &amp; Engineering Roles</h2>
+          <p class="section-subtitle" data-i18n="exp.subtitle">Building enterprise backends and AI systems across
+            Tehran, Isfahan, and Germany.</p>
+        </div>
+
+        <div class="timeline" id="expTimeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timelineProgress"></div>
+          </div>
+
+          <!-- Role 1: Hamkaran System -->
+          <article class="exp-card reveal">
+            <div class="exp-top">
+              <div class="exp-identity">
+                <span class="brand-mark-box"><img src="assets/logos/hamkaran.webp" alt="Hamkaran System logo" width="36"
+                    height="36"></span>
+                <div>
+                  <h3 class="exp-role"><strong data-i18n="exp.1.role">Backend Developer</strong></h3>
+                  <div class="exp-company-row">
+                    <strong class="exp-company" data-i18n="exp.1.co">Hamkaran System (همکاران سیستم)</strong>
+                    <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
+                        data-i18n="loc.tehran">Tehran</span></span>
+                  </div>
+                </div>
+              </div>
+              <span class="exp-date-badge"><strong data-i18n="exp.1.date">Sep 2026 – Present</strong></span>
+            </div>
+            <ul class="exp-bullets">
+              <li data-i18n-html="exp.1.b1">Enterprise backend services with <strong class="skill">C#</strong>, <strong
+                  class="skill">.NET</strong>, <strong class="skill">ASP.NET</strong>, and <strong class="skill">SQL
+                  Server</strong>.</li>
+              <li data-i18n-html="exp.1.b2">Cloud engineering and CI/CD pipelines on <strong
+                  class="skill">Azure</strong> and <strong class="skill">Azure DevOps</strong>.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tech-pill"><img src="assets/logos/tech/csharp.svg" class="tech-ico" alt="">C#</span>
+              <span class="tech-pill"><img src="assets/logos/tech/aspnet.svg" class="tech-ico" alt="">ASP.NET</span>
+              <span class="tech-pill"><img src="assets/logos/tech/dotnet.svg" class="tech-ico" alt="">.NET</span>
+              <span class="tech-pill"><img src="assets/logos/tech/sqlserver.svg" class="tech-ico" alt="">SQL
+                Server</span>
+              <span class="tech-pill"><img src="assets/logos/tech/azure.svg" class="tech-ico" alt="">Azure</span>
+              <span class="tech-pill"><img src="assets/logos/tech/azure-devops.svg" class="tech-ico" alt="">Azure
+                DevOps</span>
+            </div>
+          </article>
+
+          <!-- Role 2: AIVecto (Germany Remote) -->
+          <article class="exp-card reveal">
+            <div class="exp-top">
+              <div class="exp-identity">
+                <span class="brand-mark-box"><img src="assets/logos/aivecto.webp" alt="AIVecto logo" width="36"
+                    height="36"></span>
+                <div>
+                  <h3 class="exp-role"><strong data-i18n="exp.2.role">AI (OpenCV) Developer</strong></h3>
+                  <div class="exp-company-row">
+                    <strong class="exp-company" data-i18n="exp.2.co">AIVecto (German Company)</strong>
+                    <span class="loc-pill"><img src="assets/logos/tech/loc-germany.svg" alt="" width="14"
+                        height="14"><span data-i18n="loc.germany">Germany (Remote)</span></span>
+                    <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
+                        data-i18n="loc.isfahan">Isfahan</span></span>
+                  </div>
+                </div>
+              </div>
+              <span class="exp-date-badge"><strong data-i18n="exp.2.date">Sep 2026 – Present</strong></span>
+            </div>
+            <ul class="exp-bullets">
+              <li data-i18n-html="exp.2.b1">Developing production image &amp; text AI models remotely for Germany using
+                <strong class="skill">Python</strong> and <strong class="skill">OpenCV</strong>.</li>
+              <li data-i18n-html="exp.2.b2">Building <strong class="skill">Deep Learning</strong>, <strong
+                  class="skill">Machine Learning</strong>, and analytics pipelines with <strong
+                  class="skill">NumPy</strong> &amp; <strong class="skill">Pandas</strong>.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tech-pill"><img src="assets/logos/tech/python.svg" class="tech-ico" alt="">Python</span>
+              <span class="tech-pill"><img src="assets/logos/tech/opencv.svg" class="tech-ico" alt="">OpenCV
+                (cv2)</span>
+              <span class="tech-pill"><img src="assets/logos/tech/ai-brain.svg" class="tech-ico" alt="">Deep
+                Learning</span>
+              <span class="tech-pill"><img src="assets/logos/tech/numpy.svg" class="tech-ico" alt="">NumPy</span>
+              <span class="tech-pill"><img src="assets/logos/tech/pandas.svg" class="tech-ico" alt="">Pandas</span>
+              <span class="tech-pill"><img src="assets/logos/tech/matplotlib.svg" class="tech-ico"
+                  alt="">Matplotlib</span>
+            </div>
+          </article>
+
+          <!-- Role 3: Footballit Platform (Req 13: FULL-STACK Front-End React + Back-End .NET/C#) -->
+          <article class="exp-card reveal">
+            <div class="exp-top">
+              <div class="exp-identity">
+                <span class="brand-mark-box light-pill"><img src="assets/logos/footballit.webp" alt="Footballit logo"
+                    width="36" height="36"></span>
+                <div>
+                  <h3 class="exp-role"><strong data-i18n="exp.3.role">Full-Stack Developer (Front-End +
+                      Back-End)</strong></h3>
+                  <div class="exp-company-row">
+                    <strong class="exp-company" data-i18n="exp.3.co">Footballit Platform (سامانه فوتبالیت)</strong>
+                    <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
+                        data-i18n="loc.isfahan">Isfahan</span></span>
+                  </div>
+                </div>
+              </div>
+              <span class="exp-date-badge"><strong data-i18n="exp.3.date">Jul 2026 – Present</strong></span>
+            </div>
+            <ul class="exp-bullets">
+              <li data-i18n-html="exp.3.b1">Engineering interactive <strong class="skill">Front-End</strong> modules
+                with <strong class="skill">React</strong>, <strong class="skill">JavaScript</strong>, <strong
+                  class="skill">Tailwind CSS</strong>, and <strong class="skill">HTML5/CSS3</strong>.</li>
+              <li data-i18n-html="exp.3.b2">Building scalable <strong class="skill">Back-End</strong> APIs with <strong
+                  class="skill">C#</strong>, <strong class="skill">ASP.NET</strong>, <strong
+                  class="skill">.NET</strong>, and <strong class="skill">SQL Server</strong>.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tech-pill"><img src="assets/logos/tech/react.svg" class="tech-ico" alt="">React</span>
+              <span class="tech-pill"><img src="assets/logos/tech/javascript.svg" class="tech-ico"
+                  alt="">JavaScript</span>
+              <span class="tech-pill"><img src="assets/logos/tech/tailwind.svg" class="tech-ico" alt="">Tailwind
+                CSS</span>
+              <span class="tech-pill"><img src="assets/logos/tech/html5.svg" class="tech-ico" alt="">HTML5</span>
+              <span class="tech-pill"><img src="assets/logos/tech/css3.svg" class="tech-ico" alt="">CSS3</span>
+              <span class="tech-pill"><img src="assets/logos/tech/csharp.svg" class="tech-ico" alt="">C#</span>
+              <span class="tech-pill"><img src="assets/logos/tech/aspnet.svg" class="tech-ico" alt="">ASP.NET</span>
+              <span class="tech-pill"><img src="assets/logos/tech/dotnet.svg" class="tech-ico" alt="">.NET</span>
+              <span class="tech-pill"><img src="assets/logos/tech/sqlserver.svg" class="tech-ico" alt="">SQL
+                Server</span>
+              <span class="tech-pill"><img src="assets/logos/tech/git.svg" class="tech-ico" alt="">Git</span>
+            </div>
+          </article>
+
+          <!-- Role 4: KiBehtar -->
+          <article class="exp-card reveal">
+            <div class="exp-top">
+              <div class="exp-identity">
+                <span class="brand-mark-box"><img src="assets/logos/kibehtar.webp" alt="KiBehtar logo" width="36"
+                    height="36"></span>
+                <div>
+                  <h3 class="exp-role"><strong data-i18n="exp.4.role">Full-Stack Developer</strong></h3>
+                  <div class="exp-company-row">
+                    <strong class="exp-company" data-i18n="exp.4.co">KiBehtar (کی‌بهتر)</strong>
+                    <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
+                        data-i18n="loc.isfahan">Isfahan</span></span>
+                  </div>
+                </div>
+              </div>
+              <span class="exp-date-badge"><strong data-i18n="exp.4.date">Dec 2025 – Present</strong></span>
+            </div>
+            <ul class="exp-bullets">
+              <li data-i18n-html="exp.4.b1">Developing server-side <strong class="skill">Back-End</strong> services with
+                <strong class="skill">Python</strong>, <strong class="skill">Django</strong>, and <strong
+                  class="skill">PostgreSQL</strong>.</li>
+              <li data-i18n-html="exp.4.b2">Connecting <strong class="skill">React</strong> front-end interfaces to APIs
+                and validating end-to-end database reliability.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tech-pill"><img src="assets/logos/tech/python.svg" class="tech-ico" alt="">Python</span>
+              <span class="tech-pill"><img src="assets/logos/tech/django.svg" class="tech-ico" alt="">Django</span>
+              <span class="tech-pill"><img src="assets/logos/tech/react.svg" class="tech-ico" alt="">React</span>
+              <span class="tech-pill"><img src="assets/logos/tech/postgresql.svg" class="tech-ico"
+                  alt="">PostgreSQL</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03. PROJECTS (ALL 8 PROJECTS WITH LOGOS & CUSTOM VISUALS) ==================== -->
+    <section id="projects" class="section section-band" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="projects-toolbar reveal">
+          <div class="section-header" style="margin-bottom: 0;">
+            <span class="section-eyebrow" data-i18n="proj.eyebrow">03 · AI &amp; Software Portfolio</span>
+            <h2 id="projects-heading" class="section-title" data-i18n="proj.title">Featured Projects</h2>
+            <p class="section-subtitle" data-i18n="proj.subtitle">Computer vision pipelines, full-stack platforms,
+              cross-platform PWAs, and desktop software.</p>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true"
+              data-i18n="proj.fAll">All (8)</button>
+            <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false" data-i18n="proj.fAi">AI &amp;
+              Vision (3)</button>
+            <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false"
+              data-i18n="proj.fWeb">Full-Stack (4)</button>
+            <button type="button" class="filter-btn" data-filter="systems" aria-pressed="false"
+              data-i18n="proj.fSys">Desktop (1)</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: NeuroScan AI -->
+          <article class="project-card featured-ai reveal" data-category="ai">
+            <div class="project-preview">
+              <img src="assets/projects/neuroscan-ai.svg" alt="NeuroScan AI medical MRI and Grad-CAM schematic"
+                width="800" height="500" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-badge-pill" data-i18n="proj.1.badge">Medical AI · Open-Source</span>
+                <span class="project-date-pill" data-i18n="proj.1.date">Nov – Dec 2026</span>
+              </div>
+              <div class="project-title-row">
+                <span class="brand-mark-box sm"><img src="assets/logos/tech/ai-brain.svg" alt="" width="24"
+                    height="24"></span>
+                <h3 class="project-title" data-i18n="proj.1.title">NeuroScan AI — Brain Tumor Radiomics</h3>
+              </div>
+              <p class="project-desc" data-i18n-html="proj.1.desc">
+                CT &amp; MRI neuro-radiology system uniting <strong class="skill">OpenCV 5.0</strong> skull-stripping
+                &amp; radiomic biomarkers with <strong class="skill">PyTorch</strong> WHO grading and <strong
+                  class="skill">Grad-CAM</strong> heatmaps.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-pill"><img src="assets/logos/tech/python.svg" class="tech-ico" alt="">Python</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/opencv.svg" class="tech-ico" alt="">OpenCV
+                    5.0</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/pytorch.svg" class="tech-ico"
+                      alt="">PyTorch</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/ai-brain.svg" class="tech-ico"
+                      alt="">Grad-CAM</span>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="action-link" data-spec-id="neuroscan"
+                    data-i18n="proj.btnSpecs">Architecture Specs</button>
+                  <a href="https://github.com/amirce73" target="_blank" rel="noopener noreferrer"
+                    class="action-link ghost" data-i18n="proj.btnGithub">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: FizioAi -->
+          <article class="project-card featured-ai reveal" data-category="ai">
+            <div class="project-preview">
+              <img src="assets/projects/fizio-ai.svg"
+                alt="FizioAi in-browser 21-point 3D kinematics and Web Workers preview" width="800" height="500"
+                loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-badge-pill" data-i18n="proj.2.badge">Clinical Edge AI · Open-Source</span>
+                <span class="project-date-pill" data-i18n="proj.2.date">Oct – Nov 2026</span>
+              </div>
+              <div class="project-title-row">
+                <span class="brand-mark-box sm"><img src="assets/logos/tech/mediapipe.svg" alt="" width="24"
+                    height="24"></span>
+                <h3 class="project-title" data-i18n="proj.2.title">FizioAi (توان‌یار AI) — Tele-Rehabilitation</h3>
+              </div>
+              <p class="project-desc" data-i18n-html="proj.2.desc">
+                100% in-browser clinical biomechanics using 3 <strong class="skill">Web Workers</strong>, <strong
+                  class="skill">MediaPipe</strong>, <strong class="skill">OpenCV WASM</strong>, Mirror Therapy, 120ms
+                DAF, and <strong class="skill">Django 6</strong> sync.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-pill"><img src="assets/logos/tech/react.svg" class="tech-ico" alt="">React 19</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/typescript.svg" class="tech-ico"
+                      alt="">TypeScript</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/mediapipe.svg" class="tech-ico"
+                      alt="">MediaPipe</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/opencv.svg" class="tech-ico" alt="">OpenCV
+                    WASM</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/webworkers.svg" class="tech-ico" alt="">Web
+                    Workers</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/django.svg" class="tech-ico" alt="">Django
+                    6</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/vitest.svg" class="tech-ico" alt="">Vitest</span>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="action-link" data-spec-id="fizioai"
+                    data-i18n="proj.btnSpecs">Architecture Specs</button>
+                  <a href="https://github.com/amirce73" target="_blank" rel="noopener noreferrer"
+                    class="action-link ghost" data-i18n="proj.btnGithub">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: OpenCV Vision Toolkit -->
+          <article class="project-card featured-ai reveal" data-category="ai">
+            <div class="project-preview">
+              <img src="assets/projects/opencv-toolkit.svg"
+                alt="Real-Time OpenCV Vision Toolkit 5-mode classical CV preview" width="800" height="500"
+                loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-badge-pill" data-i18n="proj.3.badge">Real-Time CV · Open-Source</span>
+                <span class="project-date-pill" data-i18n="proj.3.date">Jun 2026</span>
+              </div>
+              <div class="project-title-row">
+                <span class="brand-mark-box sm"><img src="assets/logos/tech/opencv.svg" alt="" width="24"
+                    height="24"></span>
+                <h3 class="project-title" data-i18n="proj.3.title">Real-Time OpenCV Vision Toolkit</h3>
+              </div>
+              <p class="project-desc" data-i18n-html="proj.3.desc">
+                GPU-free, high-FPS 5-mode OOP vision suite in <strong class="skill">Python</strong>, <strong
+                  class="skill">OpenCV</strong>, and <strong class="skill">NumPy</strong>: Motion Security, HSV Virtual
+                Painter, Haar Face &amp; Canny Sketch.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-pill"><img src="assets/logos/tech/python.svg" class="tech-ico" alt="">Python</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/opencv.svg" class="tech-ico" alt="">OpenCV
+                    (cv2)</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/numpy.svg" class="tech-ico" alt="">NumPy</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/algorithms.svg" class="tech-ico" alt="">OOP &amp;
+                    Canny</span>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="action-link" data-spec-id="opencv" data-i18n="proj.btnSpecs">Architecture
+                    Specs</button>
+                  <a href="https://github.com/amirce73" target="_blank" rel="noopener noreferrer"
+                    class="action-link ghost" data-i18n="proj.btnGithub">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Footballit Platform (Req 13: Full-Stack Front-End React + Back-End .NET/C#) -->
+          <article class="project-card reveal" data-category="fullstack">
+            <div class="project-preview">
+              <img src="assets/projects/footballit.svg"
+                alt="Footballit Platform Full-Stack React and ASP.NET architecture preview" width="800" height="500"
+                loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-badge-pill" data-i18n="proj.4.badge">Full-Stack · Front-End + Back-End</span>
+                <span class="project-date-pill" data-i18n="proj.4.date">Jul 2026 – Present</span>
+              </div>
+              <div class="project-title-row">
+                <span class="brand-mark-box sm light-pill"><img src="assets/logos/footballit.webp" alt="Footballit logo"
+                    width="26" height="26"></span>
+                <h3 class="project-title" data-i18n="proj.4.title">Footballit Platform (سامانه فوتبالیت)</h3>
+              </div>
+              <p class="project-desc" data-i18n-html="proj.4.desc">
+                Full-Stack sports platform: interactive <strong class="skill">Front-End</strong> in <strong
+                  class="skill">React</strong> &amp; <strong class="skill">Tailwind CSS</strong> coupled with <strong
+                  class="skill">ASP.NET</strong> / <strong class="skill">C#</strong> APIs and <strong class="skill">SQL
+                  Server</strong>.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-pill"><img src="assets/logos/tech/react.svg" class="tech-ico" alt="">React</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/javascript.svg" class="tech-ico"
+                      alt="">JavaScript</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/tailwind.svg" class="tech-ico" alt="">Tailwind
+                    CSS</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/csharp.svg" class="tech-ico" alt="">C#</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/aspnet.svg" class="tech-ico" alt="">ASP.NET</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/dotnet.svg" class="tech-ico" alt="">.NET</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/sqlserver.svg" class="tech-ico" alt="">SQL
+                    Server</span>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="action-link" data-spec-id="footballit"
+                    data-i18n="proj.btnSpecs">Architecture Specs</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: KiBehtar -->
+          <article class="project-card reveal" data-category="fullstack">
+            <div class="project-preview">
+              <img src="assets/projects/kibehtar.svg"
+                alt="KiBehtar PWA, Native Capacitor 8 and Django GraphQL architecture preview" width="800" height="500"
+                loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-badge-pill" data-i18n="proj.5.badge">Full-Stack PWA &amp; Android</span>
+                <span class="project-date-pill" data-i18n="proj.5.date">Dec 2025</span>
+              </div>
+              <div class="project-title-row">
+                <span class="brand-mark-box sm"><img src="assets/logos/kibehtar.webp" alt="KiBehtar logo" width="26"
+                    height="26"></span>
+                <h3 class="project-title" data-i18n="proj.5.title">KiBehtar App — PWA, Android &amp; GraphQL</h3>
+              </div>
+              <p class="project-desc" data-i18n-html="proj.5.desc">
+                <strong class="skill">React 19</strong> + <strong class="skill">TypeScript</strong> + <strong
+                  class="skill">Capacitor 8</strong> native Android app powered by <strong class="skill">Django
+                  5</strong>, <strong class="skill">Apollo GraphQL</strong>, <strong class="skill">Redis</strong> &amp;
+                <strong class="skill">Elasticsearch</strong>.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-pill"><img src="assets/logos/tech/react.svg" class="tech-ico" alt="">React 19</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/typescript.svg" class="tech-ico"
+                      alt="">TypeScript</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/vite.svg" class="tech-ico" alt="">Vite 8</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/apollo.svg" class="tech-ico" alt="">Apollo</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/capacitor.svg" class="tech-ico" alt="">Capacitor
+                    8</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/django.svg" class="tech-ico" alt="">Django
+                    5</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/postgresql.svg" class="tech-ico"
+                      alt="">PostgreSQL</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/redis.svg" class="tech-ico" alt="">Redis</span>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="action-link" data-spec-id="kibehtar"
+                    data-i18n="proj.btnSpecs">Architecture Specs</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: InMoshaver Academy -->
+          <article class="project-card reveal" data-category="fullstack">
+            <div class="project-preview">
+              <img src="assets/projects/inmoshaver.svg" alt="InMoshaver Academy educational platform preview"
+                width="800" height="500" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-badge-pill" data-i18n="proj.6.badge">Educational Web Platform</span>
+                <span class="project-date-pill" data-i18n="proj.6.date">Dec 2025</span>
+              </div>
+              <div class="project-title-row">
+                <span class="brand-mark-box sm"><img src="assets/logos/inmoshaver.svg" alt="InMoshaver logo" width="26"
+                    height="26"></span>
+                <h3 class="project-title" data-i18n="proj.6.title">InMoshaver Academy (inmoshaver.ir)</h3>
+              </div>
+              <p class="project-desc" data-i18n-html="proj.6.desc">
+                Fast, responsive educational platform engineered with modular <strong class="skill">Django</strong> MTV
+                architecture, <strong class="skill">Tailwind CSS</strong>, and clean <strong
+                  class="skill">JavaScript</strong>.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-pill"><img src="assets/logos/tech/python.svg" class="tech-ico" alt="">Python</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/django.svg" class="tech-ico" alt="">Django</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/tailwind.svg" class="tech-ico" alt="">Tailwind
+                    CSS</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/javascript.svg" class="tech-ico"
+                      alt="">JavaScript</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/html5.svg" class="tech-ico" alt="">HTML5</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://inmoshaver.ir" target="_blank" rel="noopener noreferrer" class="action-link"
+                    data-i18n="proj.btnLive">Visit Live Site ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7: amirce73.ir -->
+          <article class="project-card reveal" data-category="fullstack">
+            <div class="project-preview">
+              <img src="assets/projects/amirce73-web.svg" alt="amirce73.ir 100 percent local portfolio schematic"
+                width="800" height="500" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-badge-pill" data-i18n="proj.7.badge">Engineering Portfolio · Open-Source</span>
+                <span class="project-date-pill" data-i18n="proj.7.date">2025 – 2026</span>
+              </div>
+              <div class="project-title-row">
+                <span class="brand-mark-box sm"><img src="assets/images/logo-sm.webp" alt="amirce73 logo" width="26"
+                    height="26"></span>
+                <h3 class="project-title" data-i18n="proj.7.title">amirce73.ir — Zero-Dependency Portfolio</h3>
+              </div>
+              <p class="project-desc" data-i18n-html="proj.7.desc">
+                100% self-hosted AI × Software portfolio in <strong class="skill">HTML5</strong>, <strong
+                  class="skill">CSS3</strong>, and <strong class="skill">JavaScript</strong> with local Vazirmatn fonts,
+                neural canvas &amp; custom SVG schematics.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-pill"><img src="assets/logos/tech/html5.svg" class="tech-ico" alt="">HTML5</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/css3.svg" class="tech-ico" alt="">CSS3</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/javascript.svg" class="tech-ico"
+                      alt="">JavaScript</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/amirce73/amirce73.ir" target="_blank" rel="noopener noreferrer"
+                    class="action-link" data-i18n="proj.btnRepo">GitHub Repo ↗</a>
+                  <a href="https://amirce73.ir" target="_blank" rel="noopener noreferrer" class="action-link ghost"
+                    data-i18n="proj.btnLive">Visit Live Site ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 8: PVZ4 -->
+          <article class="project-card reveal" data-category="systems">
+            <div class="project-preview">
+              <img src="assets/projects/pvz4.webp" alt="PVZ4 Plants vs Zombies Java and JavaFX remake cover artwork"
+                width="800" height="500" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-badge-pill" data-i18n="proj.8.badge">Desktop Game · JavaFX</span>
+                <span class="project-date-pill" data-i18n="proj.8.date">Sep 2025</span>
+              </div>
+              <div class="project-title-row">
+                <span class="brand-mark-box sm"><img src="assets/logos/tech/java.svg" alt="Java logo" width="26"
+                    height="26"></span>
+                <h3 class="project-title" data-i18n="proj.8.title">JAVA (PVZ4) — Plants vs. Zombies Remake</h3>
+              </div>
+              <p class="project-desc" data-i18n-html="proj.8.desc">
+                Object-oriented strategy game built with <strong class="skill">Java</strong>, <strong
+                  class="skill">JavaFX</strong> multithreaded rendering, and persistent <strong
+                  class="skill">SQL</strong> storage.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-pill"><img src="assets/logos/tech/java.svg" class="tech-ico" alt="">Java</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/javafx.svg" class="tech-ico" alt="">JavaFX</span>
+                  <span class="tech-pill"><img src="assets/logos/tech/sqlserver.svg" class="tech-ico" alt="">SQL</span>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="action-link" data-video-src="assets/projects/pvz4.mp4"
+                    data-i18n="proj.btnVideo">Watch Gameplay Demo ▶</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 04. CERTIFICATES & CREDENTIALS ==================== -->
+    <section id="certificates" class="section" aria-labelledby="certs-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="cert.eyebrow">04 · Verified Credentials</span>
+          <h2 id="certs-heading" class="section-title" data-i18n="cert.title">Certificates &amp; Competitions</h2>
+          <p class="section-subtitle" data-i18n="cert.subtitle">Click any certificate to inspect the full-resolution
+            credential in the lightbox.</p>
+        </div>
+
+        <div class="certs-grid">
+          <!-- Cert 1: ICPC 2025 Asia Tehran -->
+          <article class="cert-card reveal">
+            <button type="button" class="cert-thumb-btn" data-cert-index="0"
+              aria-label="View 2025 ICPC Asia Tehran Regional Certificate">
+              <picture>
+                <source srcset="assets/certificates/icpc-2025-tehran.webp" type="image/webp">
+                <img src="assets/certificates/icpc-2025-tehran.png"
+                  alt="2025 ICPC Asia Tehran Regional Contest Honorable Mention Certificate" width="800" height="565"
+                  loading="lazy">
+              </picture>
+              <span class="cert-zoom-hint">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <span data-i18n="cert.zoom">View Full Certificate</span>
+              </span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-issuer-row">
+                <span class="cert-issuer-brand">
+                  <img src="assets/logos/icpc.svg" alt="ICPC" width="22" height="22">
+                  <img src="assets/logos/sharif.svg" alt="Sharif University" width="22" height="22">
+                  <span data-i18n="cert.1.issuer">ICPC · Sharif Univ.</span>
+                </span>
+                <span class="cert-date" data-i18n="cert.1.date">12 Nov 2025</span>
+              </div>
+              <h3 class="cert-title" data-i18n="cert.1.title">2025 ICPC Asia Tehran Regional — Honorable</h3>
+              <p class="cert-desc" data-i18n-html="cert.1.desc">
+                Honorable Mention representing Isfahan University using <strong class="skill">Java</strong> &amp;
+                <strong class="skill">Python</strong>.
+              </p>
+              <div class="tag-row">
+                <span class="tech-pill"><img src="assets/logos/tech/java.svg" class="tech-ico" alt="">Java</span>
+                <span class="tech-pill"><img src="assets/logos/tech/python.svg" class="tech-ico" alt="">Python</span>
+              </div>
+              <div class="cert-links">
+                <button type="button" class="cert-link" data-cert-index="0" data-i18n="cert.viewBtn">Preview
+                  Image</button>
+                <a href="assets/certificates/icpc-2025-tehran.pdf" target="_blank" rel="noopener noreferrer"
+                  class="cert-link" data-i18n="cert.1.link">Original PDF ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 2: Harvard CS50P -->
+          <article class="cert-card reveal" style="--stagger: 70ms;">
+            <button type="button" class="cert-thumb-btn" data-cert-index="1"
+              aria-label="View Harvard CS50 Python Certificate">
+              <picture>
+                <source srcset="assets/certificates/cs50p.webp" type="image/webp">
+                <img src="assets/certificates/cs50p.png" alt="Harvard University CS50 Python Certificate" width="800"
+                  height="618" loading="lazy">
+              </picture>
+              <span class="cert-zoom-hint">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <span data-i18n="cert.zoom">View Full Certificate</span>
+              </span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-issuer-row">
+                <span class="cert-issuer-brand">
+                  <img src="assets/logos/harvard.svg" alt="Harvard University" width="22" height="22">
+                  <span data-i18n="cert.2.issuer">Harvard University</span>
+                </span>
+                <span class="cert-date" data-i18n="cert.2.date">2026 (Mehr 1404)</span>
+              </div>
+              <h3 class="cert-title" data-i18n="cert.2.title">CS50's Programming with Python (CS50P)</h3>
+              <p class="cert-desc" data-i18n-html="cert.2.desc">
+                Nine algorithmic problem sets and final software project in <strong class="skill">Python</strong>.
+              </p>
+              <div class="tag-row">
+                <span class="tech-pill"><img src="assets/logos/tech/python.svg" class="tech-ico" alt="">Python</span>
+              </div>
+              <div class="cert-links">
+                <button type="button" class="cert-link" data-cert-index="1" data-i18n="cert.viewBtn">Preview
+                  Image</button>
+                <a href="https://cs50.harvard.edu/certificates/ac436ef5-d50a-4344-a21f-49fdbc6d7316" target="_blank"
+                  rel="noopener noreferrer" class="cert-link" data-i18n="cert.2.link">Verify at Harvard ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 3: Harvard CS50x -->
+          <article class="cert-card reveal" style="--stagger: 140ms;">
+            <button type="button" class="cert-thumb-btn" data-cert-index="2"
+              aria-label="View Harvard CS50x Certificate">
+              <picture>
+                <source srcset="assets/certificates/cs50x.webp" type="image/webp">
+                <img src="assets/certificates/cs50x.png" alt="Harvard University CS50x Certificate" width="800"
+                  height="545" loading="lazy">
+              </picture>
+              <span class="cert-zoom-hint">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <span data-i18n="cert.zoom">View Full Certificate</span>
+              </span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-issuer-row">
+                <span class="cert-issuer-brand">
+                  <img src="assets/logos/harvard.svg" alt="Harvard University" width="22" height="22">
+                  <span data-i18n="cert.3.issuer">Harvard University</span>
+                </span>
+                <span class="cert-date" data-i18n="cert.3.date">2025 (Tir 1403)</span>
+              </div>
+              <h3 class="cert-title" data-i18n="cert.3.title">CS50x: Computer Science</h3>
+              <p class="cert-desc" data-i18n-html="cert.3.desc">
+                Ten CS problem sets &amp; web project covering <strong class="skill">C</strong>, <strong
+                  class="skill">Python</strong>, <strong class="skill">SQL</strong>, and <strong
+                  class="skill">JavaScript</strong>.
+              </p>
+              <div class="tag-row">
+                <span class="tech-pill"><img src="assets/logos/tech/c.svg" class="tech-ico" alt="">C</span>
+                <span class="tech-pill"><img src="assets/logos/tech/python.svg" class="tech-ico" alt="">Python</span>
+                <span class="tech-pill"><img src="assets/logos/tech/javascript.svg" class="tech-ico" alt="">JS</span>
+              </div>
+              <div class="cert-links">
+                <button type="button" class="cert-link" data-cert-index="2" data-i18n="cert.viewBtn">Preview
+                  Image</button>
+                <a href="https://cs50.harvard.edu/certificates/f1fec0ef-d828-4784-b664-df75eee6eb80" target="_blank"
+                  rel="noopener noreferrer" class="cert-link" data-i18n="cert.3.link">Verify at Harvard ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 05. SKILLS MATRIX (EVERY SKILL WITH ITS LOCAL LOGO) ==================== -->
+    <section id="skills" class="section section-band" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="skills.eyebrow">05 · Technology Matrix</span>
+          <h2 id="skills-heading" class="section-title" data-i18n="skills.title">Skills &amp; Tech Stack</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <div class="skill-group-header">
+              <span class="skill-icon-box"><img src="assets/logos/tech/ai-brain.svg" alt="" width="20"
+                  height="20"></span>
+              <h3 class="skill-group-title" data-i18n="skills.g1">AI, Computer Vision &amp; Data Science</h3>
+            </div>
+            <div class="tag-row">
+              <span class="tech-pill"><img src="assets/logos/tech/python.svg" class="tech-ico" alt="">Python</span>
+              <span class="tech-pill"><img src="assets/logos/tech/opencv.svg" class="tech-ico" alt="">OpenCV (cv2 /
+                WASM)</span>
+              <span class="tech-pill"><img src="assets/logos/tech/pytorch.svg" class="tech-ico" alt="">PyTorch</span>
+              <span class="tech-pill"><img src="assets/logos/tech/mediapipe.svg" class="tech-ico"
+                  alt="">MediaPipe</span>
+              <span class="tech-pill"><img src="assets/logos/tech/ai-brain.svg" class="tech-ico" alt="">Deep
+                Learning</span>
+              <span class="tech-pill"><img src="assets/logos/tech/ai-brain.svg" class="tech-ico" alt="">Machine
+                Learning</span>
+              <span class="tech-pill"><img src="assets/logos/tech/ai-brain.svg" class="tech-ico" alt="">Grad-CAM
+                (XAI)</span>
+              <span class="tech-pill"><img src="assets/logos/tech/numpy.svg" class="tech-ico" alt="">NumPy</span>
+              <span class="tech-pill"><img src="assets/logos/tech/pandas.svg" class="tech-ico" alt="">Pandas</span>
+              <span class="tech-pill"><img src="assets/logos/tech/matplotlib.svg" class="tech-ico"
+                  alt="">Matplotlib</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <div class="skill-group-header">
+              <span class="skill-icon-box"><img src="assets/logos/tech/dotnet.svg" alt="" width="20" height="20"></span>
+              <h3 class="skill-group-title" data-i18n="skills.g2">Backend &amp; Systems Architecture</h3>
+            </div>
+            <div class="tag-row">
+              <span class="tech-pill"><img src="assets/logos/tech/csharp.svg" class="tech-ico" alt="">C#</span>
+              <span class="tech-pill"><img src="assets/logos/tech/aspnet.svg" class="tech-ico" alt="">ASP.NET Core / Web
+                API</span>
+              <span class="tech-pill"><img src="assets/logos/tech/dotnet.svg" class="tech-ico" alt="">.NET</span>
+              <span class="tech-pill"><img src="assets/logos/tech/django.svg" class="tech-ico" alt="">Django (5 /
+                6)</span>
+              <span class="tech-pill"><img src="assets/logos/tech/drf.svg" class="tech-ico" alt="">Django REST</span>
+              <span class="tech-pill"><img src="assets/logos/tech/fastapi.svg" class="tech-ico" alt="">FastAPI</span>
+              <span class="tech-pill"><img src="assets/logos/tech/graphql.svg" class="tech-ico" alt="">GraphQL</span>
+              <span class="tech-pill"><img src="assets/logos/tech/websockets.svg" class="tech-ico"
+                  alt="">WebSockets</span>
+              <span class="tech-pill"><img src="assets/logos/tech/java.svg" class="tech-ico" alt="">Java</span>
+              <span class="tech-pill"><img src="assets/logos/tech/javafx.svg" class="tech-ico" alt="">JavaFX</span>
+              <span class="tech-pill"><img src="assets/logos/tech/cpp.svg" class="tech-ico" alt="">C++</span>
+              <span class="tech-pill"><img src="assets/logos/tech/c.svg" class="tech-ico" alt="">C</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <div class="skill-group-header">
+              <span class="skill-icon-box"><img src="assets/logos/tech/react.svg" alt="" width="20" height="20"></span>
+              <h3 class="skill-group-title" data-i18n="skills.g3">Frontend, Web &amp; Cross-Platform</h3>
+            </div>
+            <div class="tag-row">
+              <span class="tech-pill"><img src="assets/logos/tech/react.svg" class="tech-ico" alt="">React 19</span>
+              <span class="tech-pill"><img src="assets/logos/tech/typescript.svg" class="tech-ico"
+                  alt="">TypeScript</span>
+              <span class="tech-pill"><img src="assets/logos/tech/javascript.svg" class="tech-ico" alt="">JavaScript
+                (ES6+)</span>
+              <span class="tech-pill"><img src="assets/logos/tech/apollo.svg" class="tech-ico" alt="">Apollo
+                Client</span>
+              <span class="tech-pill"><img src="assets/logos/tech/vite.svg" class="tech-ico" alt="">Vite 8</span>
+              <span class="tech-pill"><img src="assets/logos/tech/tailwind.svg" class="tech-ico" alt="">Tailwind
+                CSS</span>
+              <span class="tech-pill"><img src="assets/logos/tech/html5.svg" class="tech-ico" alt="">HTML5</span>
+              <span class="tech-pill"><img src="assets/logos/tech/css3.svg" class="tech-ico" alt="">CSS3 /
+                Modules</span>
+              <span class="tech-pill"><img src="assets/logos/tech/bootstrap.svg" class="tech-ico" alt="">Bootstrap
+                5</span>
+              <span class="tech-pill"><img src="assets/logos/tech/webworkers.svg" class="tech-ico" alt="">Web
+                Workers</span>
+              <span class="tech-pill"><img src="assets/logos/tech/capacitor.svg" class="tech-ico" alt="">Capacitor
+                8</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <div class="skill-group-header">
+              <span class="skill-icon-box"><img src="assets/logos/tech/postgresql.svg" alt="" width="20"
+                  height="20"></span>
+              <h3 class="skill-group-title" data-i18n="skills.g4">Databases, Cloud, DevOps &amp; QA</h3>
+            </div>
+            <div class="tag-row">
+              <span class="tech-pill"><img src="assets/logos/tech/sqlserver.svg" class="tech-ico" alt="">SQL
+                Server</span>
+              <span class="tech-pill"><img src="assets/logos/tech/postgresql.svg" class="tech-ico"
+                  alt="">PostgreSQL</span>
+              <span class="tech-pill"><img src="assets/logos/tech/mysql.svg" class="tech-ico" alt="">MySQL</span>
+              <span class="tech-pill"><img src="assets/logos/tech/redis.svg" class="tech-ico" alt="">Redis</span>
+              <span class="tech-pill"><img src="assets/logos/tech/elasticsearch.svg" class="tech-ico"
+                  alt="">Elasticsearch</span>
+              <span class="tech-pill"><img src="assets/logos/tech/indexeddb.svg" class="tech-ico"
+                  alt="">IndexedDB</span>
+              <span class="tech-pill"><img src="assets/logos/tech/azure.svg" class="tech-ico" alt="">Azure</span>
+              <span class="tech-pill"><img src="assets/logos/tech/azure-devops.svg" class="tech-ico" alt="">Azure
+                DevOps</span>
+              <span class="tech-pill"><img src="assets/logos/tech/aws.svg" class="tech-ico" alt="">AWS S3</span>
+              <span class="tech-pill"><img src="assets/logos/tech/git.svg" class="tech-ico" alt="">Git / GitHub</span>
+              <span class="tech-pill"><img src="assets/logos/tech/vitest.svg" class="tech-ico" alt="">Vitest</span>
+              <span class="tech-pill"><img src="assets/logos/tech/eslint.svg" class="tech-ico" alt="">ESLint /
+                Oxlint</span>
+            </div>
+          </div>
+
+          <div class="skill-group wide reveal">
+            <div class="skill-group-header">
+              <span class="skill-icon-box"><img src="assets/logos/tech/algorithms.svg" alt="" width="20"
+                  height="20"></span>
+              <h3 class="skill-group-title" data-i18n="skills.g5">CS Paradigms, Leadership &amp; Languages</h3>
+            </div>
+            <div class="tag-row">
+              <span class="tech-pill"><img src="assets/logos/tech/algorithms.svg" class="tech-ico" alt="">Dynamic &amp;
+                Linear Programming</span>
+              <span class="tech-pill"><img src="assets/logos/tech/algorithms.svg" class="tech-ico" alt="">OOP ·
+                Functional · Reactive</span>
+              <span class="tech-pill" data-i18n="skills.s1">Problem Solving</span>
+              <span class="tech-pill" data-i18n="skills.s2">Team &amp; Remote Leadership</span>
+              <span class="tech-pill" data-i18n="skills.s3">Decision-Making &amp; Ownership</span>
+              <span class="tech-pill" data-i18n="skills.s4">Persian (Native) · English (Professional)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 06. CONTACT ==================== -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div>
+            <span class="section-eyebrow" data-i18n="contact.eyebrow">06 · Direct Contact</span>
+            <h2 id="contact-heading" class="section-title" data-i18n="contact.title">Let's Build Intelligent Systems
+            </h2>
+            <div class="loc-group" style="margin-top: 14px;">
+              <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
+                  data-i18n="loc.isfahan">Isfahan</span></span>
+              <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
+                  data-i18n="loc.tehran">Tehran</span></span>
+              <span class="loc-pill"><img src="assets/logos/tech/loc-germany.svg" alt="" width="14" height="14"><span
+                  data-i18n="loc.germany">Germany (Remote)</span></span>
+            </div>
+          </div>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <a href="mailto:amirmahddiii777@gmail.com" class="contact-item-left">
+                <span class="skill-icon-box" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <span class="contact-item-val ltr-inline">amirmahddiii777@gmail.com</span>
+              </a>
+              <button type="button" class="copy-pill" id="copyEmailBtn"><span id="copyEmailStatus"
+                  data-i18n="contact.copy">Copy Email</span></button>
+            </div>
+
+            <a href="tel:+989162406842" class="contact-item">
+              <div class="contact-item-left">
+                <span class="skill-icon-box" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </span>
+                <span class="contact-item-val ltr-inline">+98 916 240 6842</span>
+              </div>
+              <span class="copy-pill" data-i18n="contact.call">Call</span>
+            </a>
+
+            <div class="hero-cta-row" style="padding-top: 4px;">
+              <a href="https://www.linkedin.com/in/amirmahdi-davoudi/" target="_blank" rel="noopener noreferrer"
+                class="social-pill">
+                <img src="assets/logos/linkedin.svg" alt="LinkedIn" width="17" height="17"><span
+                  class="ltr-inline">LinkedIn ↗</span>
+              </a>
+              <a href="https://github.com/amirce73" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <img src="assets/logos/github.svg" alt="GitHub" width="17" height="17"><span class="ltr-inline">GitHub
+                  ↗</span>
+              </a>
+              <a href="https://t.me/amirce73" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <img src="assets/logos/telegram.svg" alt="Telegram" width="17" height="17"><span
+                  class="ltr-inline">Telegram ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER WITH BRAND IDENTITY & LINKEDIN ==================== -->
+  <footer class="site-footer">
     <div class="container">
-        <div class="row align-items-center justify-content-center">
-            <div class="col-lg-6 col-md-9">
-                <div class="about_image_holder mt-50 wow fadeInRightBig" data-wow-duration="1.3s" data-wow-delay="0.5s">
-                    <picture>
-                        <source media="(max-width: 950px)" srcset="assets/images/amir2.jpg">
-                        <img src="assets/images/amir3.png" alt="Amir Mahdi Davoudi">
-                    </picture>
-                    <div class="glow_background"></div>
-                </div>
-            </div>
-
-            <div class="col-lg-6">
-                <div class="about_content_glass mt-45 wow fadeInLeftBig" data-wow-duration="1.3s" data-wow-delay="0.5s">
-                    <div class="section_title">
-                        <h5 class="sub_title text_cyan">About Me</h5>
-                        <h3 class="main_title text_white">Skills & Expertise</h3>
-                        <div class="neon_line_left"></div>
-                    </div>
-                    <div class="university_badge">
-                        <img src="assets/images/ui-logo.png" alt="University of Isfahan Logo" class="uni_logo">
-                        <div class="uni_text">
-                            <span>Computer Engineering Student</span>
-                            <strong>University of Isfahan</strong>
-                        </div>
-                    </div>
-                    <p class="about_description">
-                        Hi, I am <strong>Amir Mahdi Davoudi</strong>, a Computer Engineering student at Isfahan University.
-                        As a passionate Full-Stack Developer, I specialize in designing high-performance architecture using
-                        <span class="highlight_text">Django & React</span>, engineering intelligent solutions via <span class="highlight_text">AI & Data Science</span>,
-                        and building robust software systems with <span class="highlight_text">Java & Python</span>.
-                    </p>
-
-                    <div class="about_skills pt-15">
-
-                        <div class="skill_item mt-20">
-                            <div class="skill_header">
-                                <h6 class="skill_title"><i class="lni lni-code icon-spacing"></i> Front-End <span class="skill_sub">(React, Tailwind)</span></h6>
-                                <div class="skill_percentage">
-                                    <p><span class="counter">85</span>%</p>
-                                </div>
-                            </div>
-                            <div class="skill_bar">
-                                <div class="bar_inner">
-                                    <div class="bar progress_line" data-width="85"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill_item mt-20">
-                            <div class="skill_header">
-                                <h6 class="skill_title"><i class="si si-django icon-spacing"></i> Back-End <span class="skill_sub">(Django Architecture)</span></h6>
-                                <div class="skill_percentage">
-                                    <p><span class="counter">95</span>%</p>
-                                </div>
-                            </div>
-                            <div class="skill_bar">
-                                <div class="bar_inner">
-                                    <div class="bar progress_line" data-width="95"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill_item mt-20">
-                            <div class="skill_header">
-                                <h6 class="skill_title"><i class="fa-solid fa-brain icon-spacing"></i> AI & ML <span class="skill_sub">(Data Science, Python)</span></h6>
-                                <div class="skill_percentage">
-                                    <p><span class="counter">75</span>%</p>
-                                </div>
-                            </div>
-                            <div class="skill_bar">
-                                <div class="bar_inner">
-                                    <div class="bar progress_line" data-width="75"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill_item mt-20">
-                            <div class="skill_header">
-                                <h6 class="skill_title"><i class="lni lni-python icon-spacing"></i> Software Engineering <span class="skill_sub">(Java, Python)</span></h6>
-                                <div class="skill_percentage">
-                                    <p><span class="counter">90</span>%</p>
-                                </div>
-                            </div>
-                            <div class="skill_bar">
-                                <div class="bar_inner">
-                                    <div class="bar progress_line" data-width="90"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill_item mt-20">
-                            <div class="skill_header">
-                                <h6 class="skill_title"><i class="lni lni-database icon-spacing"></i> Databases <span class="skill_sub">(SQL, PostgreSQL)</span></h6>
-                                <div class="skill_percentage">
-                                    <p><span class="counter">65</span>%</p>
-                                </div>
-                            </div>
-                            <div class="skill_bar">
-                                <div class="bar_inner">
-                                    <div class="bar progress_line" data-width="65"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="footer-top">
+        <div class="footer-affiliations" aria-label="Affiliated companies and universities">
+          <img src="assets/logos/university-of-isfahan.webp" alt="University of Isfahan" class="uni-neon-mini"
+            width="48" height="48" loading="lazy">
+          <span class="brand-mark-box sm"><img src="assets/logos/hamkaran.webp" alt="Hamkaran System" width="26"
+              height="26" loading="lazy"></span>
+          <span class="brand-mark-box sm"><img src="assets/logos/aivecto.webp" alt="AIVecto" width="26" height="26"
+              loading="lazy"></span>
+          <span class="brand-mark-box sm light-pill"><img src="assets/logos/footballit.webp" alt="Footballit" width="26"
+              height="26" loading="lazy"></span>
+          <span class="brand-mark-box sm"><img src="assets/logos/kibehtar.webp" alt="KiBehtar" width="26" height="26"
+              loading="lazy"></span>
+          <span class="brand-mark-box sm"><img src="assets/logos/harvard.svg" alt="Harvard University" width="26"
+              height="26" loading="lazy"></span>
+          <span class="brand-mark-box sm"><img src="assets/logos/sharif.svg" alt="Sharif University of Technology"
+              width="26" height="26" loading="lazy"></span>
         </div>
+
+        <div class="hero-cta-row">
+          <a href="https://www.linkedin.com/in/amirmahdi-davoudi/" target="_blank" rel="noopener noreferrer"
+            class="social-pill" aria-label="Amir Mahdi Davoudi on LinkedIn">
+            <img src="assets/logos/linkedin.svg" alt="LinkedIn logo" width="17" height="17"><span
+              class="ltr-inline">LinkedIn</span>
+          </a>
+          <a href="https://github.com/amirce73" target="_blank" rel="noopener noreferrer" class="social-pill"
+            aria-label="Amir Mahdi Davoudi on GitHub">
+            <img src="assets/logos/github.svg" alt="GitHub logo" width="17" height="17"><span
+              class="ltr-inline">GitHub</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.copy">Designed &amp; Engineered by Amir Mahdi Davoudi · 2027 Edition (100% Local
+          Self-Hosted)</p>
+        <a href="#hero" class="cert-link" data-i18n="footer.top">Back to Top ↑</a>
+      </div>
     </div>
-</section><!--====== ABOUT PART ENDS ======-->
+  </footer>
 
-<section id="certificates-slider" class="cert-section">
-    <div class="cert-title-container">
-        <h2>My Certificates</h2>
+  <!-- ==================== MODAL / LIGHTBOX ==================== -->
+  <div class="modal-backdrop" id="appModal" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalTitle">Preview</h3>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-content" id="modalContent"></div>
     </div>
+  </div>
 
-    <div class="slider-wrapper">
-        <div class="slides-container">
-            <div class="slide">
-                <img src="assets/images/CS50x.png" alt="Certificate 1" class="cert-img">
-                <div class="cert-badge">
-                    CS50x Harvard Programming (Online Course)
-                </div>
-            </div>
-
-            <div class="slide">
-                <div class="updating-box">
-                    <i class="fa-solid fa-clock-rotate-left"></i>
-                    <span>UPDATING</span>
-                </div>
-                <div class="overlay">
-                    CSS Certificate - May 2023
-                </div>
-            </div>
-
-            <div class="slide">
-                <div class="updating-box">
-                    <i class="fa-solid fa-clock-rotate-left"></i>
-                    <span>UPDATING</span>
-                </div>
-                <div class="overlay">
-                    JavaScript Certificate - June 2023
-                </div>
-            </div>
-        </div>
-
-        <button class="prev">❮</button>
-        <button class="next">❯</button>
-    </div>
-</section>
-<!-- Lightbox -->
-<div class="lightbox" id="lightbox"
-     style="position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.85); display:flex; align-items:center; justify-content:center; opacity:0; pointer-events:none; transition:0.3s; z-index:100;">
-    <span class="lightbox-close" id="lightboxClose"
-          style="position:absolute; top:20px; right:30px; font-size:2.5rem; color:white; cursor:pointer;">&times;</span>
-    <img src="" id="lightboxImg"
-         style="max-width:90%; max-height:90%; border-radius:10px; box-shadow:0 10px 25px rgba(0,0,0,0.5);">
-</div>
-
-<script>
-    const slidesContainer = document.querySelector('.slides-container');
-    const slides = document.querySelectorAll('.slide');
-    const prev = document.querySelector('.prev');
-    const next = document.querySelector('.next');
-    let current = 0;
-
-    function showSlide(index) {
-        if (index < 0) index = slides.length - 1;
-        if (index >= slides.length) index = 0;
-        current = index;
-        slidesContainer.style.transform = `translateX(${-100 * current}%)`;
-        slides.forEach((slide, i) => {
-            const overlay = slide.querySelector('.overlay');
-            overlay.style.opacity = i === current ? '1' : '0';
-            overlay.style.transform = i === current ? 'translate(-50%,0)' : 'translate(-50%,20px)';
-        });
-    }
-
-    prev.addEventListener('click', () => showSlide(current - 1));
-    next.addEventListener('click', () => showSlide(current + 1));
-
-    showSlide(0);
-
-    // Lightbox
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightboxImg');
-    const lightboxClose = document.getElementById('lightboxClose');
-
-    slides.forEach(slide => {
-
-        slide.querySelector('img').addEventListener('click', () => {
-            lightboxImg.src = slide.querySelector('img').src;
-            lightbox.classList.add('active');
-        });
-
-    });
-
-    lightboxClose.addEventListener('click', () => lightbox.classList.remove('active'));
-    lightbox.addEventListener('click', e => {
-        if (e.target === lightbox) lightbox.classList.remove('active');
-    });
-</script>
-
-
-<!--====== SERVICES PART START ======-->
-
-<!--====== SERVICES PART START ======-->
-<section id="services" class="services_area modern_services_section">
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-lg-6">
-                <div class="section_title text-center pb-30">
-                    <h5 class="sub_title text_cyan">What I Do</h5>
-                    <h3 class="main_title text_white">Services I Provide</h3>
-                    <div class="neon_line_divider"></div>
-                </div>
-            </div>
-        </div>
-        <div class="row match-height-cards">
-            <div class="col-lg-4 col-md-6 col-sm-12">
-                <div class="single_service service_card_glass mt-30 wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                    <div class="service_icon">
-                        <i class="lni lni-code"></i>
-                    </div>
-                    <div class="service_content">
-                        <h4 class="service_title">Front-End Development</h4>
-                        <p>Architecting interactive, responsive, and pixel-perfect user interfaces using modern <span class="service_span">HTML5, CSS3, JavaScript (ES6+), React</span>, and <span class="service_span">Tailwind CSS</span> frameworks.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 col-sm-12">
-                <div class="single_service service_card_glass mt-30 wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.4s">
-                    <div class="service_icon">
-                        <i class="si si-django"></i>
-                    </div>
-                    <div class="service_content">
-                        <h4 class="service_title">Back-End Architecture</h4>
-                        <p>Designing secure, robust, and scalable server-side systems and RESTful APIs utilizing the <span class="service_span">Django & Python</span> ecosystem, focusing on clean architecture and high-performance throughput.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 col-sm-12">
-                <div class="single_service service_card_glass mt-30 wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.6s">
-                    <div class="service_icon">
-                        <i class="lni lni-java"></i>
-                    </div>
-                    <div class="service_content">
-                        <h4 class="service_title">Java & JavaFX Apps</h4>
-                        <p>Developing high-performance, cross-platform desktop applications with rich graphical user interfaces (GUI) using <span class="service_span">JavaFX, MVC pattern</span>, and multi-threading execution environments.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 col-sm-12">
-                <div class="single_service service_card_glass mt-30 wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.8s">
-                    <div class="service_icon">
-                        <i class="fa-solid fa-brain"></i>
-                    </div>
-                    <div class="service_content">
-                        <h4 class="service_title">AI & Data Solutions</h4>
-                        <p>Engineering data-driven intelligent models leveraging <span class="service_span">Machine Learning, Predictive Analytics</span>, and advanced <span class="service_span">Data Science</span> techniques for predictive automation.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 col-sm-12">
-                <div class="single_service service_card_glass mt-30 wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="1.0s">
-                    <div class="service_icon">
-                        <i class="lni lni-database"></i>
-                    </div>
-                    <div class="service_content">
-                        <h4 class="service_title">Database Management</h4>
-                        <p>Designing optimal, normalized relational schemas, index optimizations, and maintaining high-availability database infrastructures utilizing enterprise <span class="service_span">SQL / PostgreSQL</span> solutions.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 col-sm-12">
-                <div class="single_service service_card_glass mt-30 wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="1.2s">
-                    <div class="service_icon">
-                        <i class="lni lni-python"></i>
-                    </div>
-                    <div class="service_content">
-                        <h4 class="service_title">Advanced Python Scripting</h4>
-                        <p>Developing automated workflows, high-speed web scrapers, data pipelines, and custom enterprise scripts leveraging deep expertise in advanced <span class="service_span">Python OOP</span> principles.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!--====== SERVICES PART ENDS ======-->
-
-
-<!--====== CALL TO ACTION PART START ======-->
-<section id="experience" class="projects_slider_section">
-    <form class="slider_form">
-
-        <input type="radio" name="fancy" value="clubs" id="clubs" checked>
-        <input type="radio" name="fancy" value="hearts" id="hearts">
-        <input type="radio" name="fancy" value="spades" id="spades">
-        <input type="radio" name="fancy" value="diamonds" id="diamonds">
-        <div style="margin:auto auto auto auto">
-            <div class="section_title text-center pb-30">
-                <h5 class="sub_title text_cyan" style="font-size: xx-large">PROJECTS</h5>
-                <div class="neon_line_divider"></div>
-            </div>
-        </div>
-        <label for="clubs" class="project-slide" id="first_slide">
-            <div class="project-card-glass">
-                <div class="project-img-holder">
-                    <img src="assets/images/PVZ4.png" alt="PVZ4 Project" class="clickable-img">
-                    <button type="button" class="project-play-btn" aria-label="Play Video">
-                        <svg viewBox="0 0 24 24" width="100%" height="100%" fill="currentColor" style="display: block; max-width: 24px; max-height: 24px; margin: auto;">
-                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                        </svg>
-                    </button>
-                </div>
-                <div class="project-details">
-                    <h3>PVZ4 Remake</h3>
-                    <p class="sub-text">
-                        <i class="fab fa-java"></i> JavaFX Architecture & Development
-                    </p>
-                </div>
-            </div>
-        </label>
-
-        <label for="hearts" class="project-slide" id="second_slide">
-            <div class="project-card-glass">
-                <div class="project-img-holder placeholder-holder">
-                    <i class="fa-solid fa-code-hourglass animated-hourglass"></i>
-                </div>
-                <div class="project-details">
-                    <h3>Project 2</h3>
-                    <p class="coming-soon-tag">Coming Soon</p>
-                </div>
-            </div>
-        </label>
-
-        <label for="spades" class="project-slide" id="third_slide">
-            <div class="project-card-glass">
-                <div class="project-img-holder placeholder-holder">
-                    <i class="fa-solid fa-code-hourglass animated-hourglass"></i>
-                </div>
-                <div class="project-details">
-                    <h3>Project 3</h3>
-                    <p class="coming-soon-tag">Coming Soon</p>
-                </div>
-            </div>
-        </label>
-
-        <label for="diamonds" class="project-slide" id="fourth_slide">
-            <div class="project-card-glass">
-                <div class="project-img-holder placeholder-holder">
-                    <i class="fa-solid fa-code-hourglass animated-hourglass"></i>
-                </div>
-                <div class="project-details">
-                    <h3>Project 4</h3>
-                    <p class="coming-soon-tag">Coming Soon</p>
-                </div>
-            </div>
-        </label>
-
-        <button type="button" class="nav-btn prev" aria-label="Previous Project">❮</button>
-        <button type="button" class="nav-btn next" aria-label="Next Project">❯</button>
-
-    </form>
-</section>
-
-<!--====== CALL TO ACTION PART ENDS ======-->
-
-<!--====== FOOTER PART START ======-->
-
-<footer id="footer" class="modern_footer_area">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12">
-                <div class="footer_content text-center">
-                    <div class="footer_logo">
-                        <a href="#home" class="footer-scroll"><img src="assets/images/logo.png" alt="Logo"></a>
-                    </div>
-
-                    <ul class="footer_social">
-                        <li><a href="https://t.me/amirce73" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="lni lni-telegram-original"></i></a></li>
-                        <li><a href="https://instagram.com/amirce73" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="lni lni-instagram"></i></a></li>
-                        <li><a href="https://www.linkedin.com/in/amirmahdi-davoudi-19693b231/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="lni lni-linkedin"></i></a></li>
-                    </ul>
-
-                    <div class="footer_email_box">
-                        <span class="email"><i class="fa-regular fa-envelope"></i> amirmahdice73@gmail.com</span>
-                    </div>
-
-                    <ul class="footer_menu">
-                        <li><a class="footer-scroll" href="#home">Home</a></li>
-                        <li><a class="footer-scroll" href="#about">About</a></li>
-                        <li><a class="footer-scroll" href="#services">Service</a></li>
-                        <li><a class="footer-scroll" href="#experience">Experience</a></li>
-                    </ul>
-
-                    <div class="footer_credit">
-                        <p class="credit">Designed & Built by <a href="#home" class="footer-scroll">Amir Mahdi Davoudi</a> © 2026</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</footer>
-<!--====== FOOTER PART ENDS ======-->
-
-<!--====== PART START ======-->
-<!--====== PART ENDS ======-->
-
-<!-- row -->
-
-
-<!--====== Jquery js ======-->
-<script src="assets/js/vendor/jquery-1.12.4.min.js"></script>
-<script src="assets/js/vendor/modernizr-3.7.1.min.js"></script>
-
-<!--====== Bootstrap js ======-->
-<script src="assets/js/popper.min.js"></script>
-<script src="assets/js/bootstrap.min.js"></script>
-
-
-<!--====== Appear js ======-->
-<script src="assets/js/jquery.appear.min.js"></script>
-
-<!--====== Scrolling Nav js ======-->
-<script src="assets/js/jquery.easing.min.js"></script>
-<script src="assets/js/scrolling-nav.js"></script>
-
-<!--====== Main js ======-->
-<script src="assets/js/main.js"></script>
-
+  <!-- 100% Local Self-Hosted Script -->
+  <script src="assets/js/portfolio.js" defer></script>
 </body>
 
 </html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <clipPath id="iclip"><circle cx="12" cy="12" r="10"/></clipPath>
+  <g clip-path="url(#iclip)">
+    <rect x="2" y="2" width="20" height="6.7" fill="#239F40"/>
+    <rect x="2" y="8.7" width="20" height="6.7" fill="#FFFFFF"/>
+    <rect x="2" y="15.3" width="20" height="6.7" fill="#DA0000"/>
+  </g>
+  <circle cx="12" cy="12" r="10" stroke="#94A3B8" stroke-width="1.2"/>
+</svg>
