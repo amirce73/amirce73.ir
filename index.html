@@ -5,14 +5,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Amir Mahdi Davoudi — AI &amp; Full-Stack Software Engineer</title>
+  <title>Amir Mahdi Davoudi — AI &amp; Full-Stack Software Engineer | amirmahdidavoudi.ir</title>
   <meta name="description"
-    content="Personal portfolio of Amir Mahdi Davoudi (amirce73): Software Engineer at Hamkaran System (.NET/C#), OpenCV AI Engineer at AIVecto (Germany), Full-Stack Developer at Footballit &amp; KiBehtar, Computer Engineering at University of Isfahan.">
+    content="Personal portfolio of Amir Mahdi Davoudi (amirmahdidavoudi.ir): Software Engineer at Hamkaran System (.NET/C#), OpenCV AI Engineer at AIVecto (Germany), Full-Stack Developer at Footballit &amp; KiBehtar, Computer Engineering at University of Isfahan.">
   <meta name="author" content="Amir Mahdi Davoudi">
   <meta name="theme-color" content="#050811">
+  <link rel="canonical" id="canonicalLink" href="https://amirmahdidavoudi.ir/">
 
   <!-- Open Graph (Local Relative Paths — Zero External Resources) -->
   <meta property="og:type" content="website">
+  <meta property="og:url" id="ogUrlMeta" content="https://amirmahdidavoudi.ir/">
+  <meta property="og:site_name" id="ogSiteNameMeta" content="amirmahdidavoudi.ir">
   <meta property="og:title" content="Amir Mahdi Davoudi — AI &amp; Full-Stack Software Engineer">
   <meta property="og:description"
     content="Software Engineer at Hamkaran System (.NET/C#) · OpenCV AI Engineer at AIVecto (Germany) · Harvard CS50 &amp; ICPC Sharif Honoree.">
@@ -34,15 +37,17 @@
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <!-- ==================== FLOATING GLASS COMMAND NAVIGATION ==================== -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" aria-hidden="true"></div>
   <header class="site-header" id="siteHeader">
     <div class="container">
       <div class="nav-shell">
-        <a href="#hero" class="brand" aria-label="Amir Mahdi Davoudi Home">
+        <a href="#hero" class="brand" id="brandHomeLink" aria-label="Amir Mahdi Davoudi Home">
           <span class="brand-logo-wrap">
-            <img src="assets/images/logo-sm.webp" alt="amirce73 brand logo" class="brand-logo" width="32" height="32">
+            <img src="assets/images/logo-sm.webp" alt="Personal portfolio brand logo" class="brand-logo" width="32"
+              height="32">
           </span>
           <span class="brand-meta">
-            <span class="brand-name ltr-inline">amirce73<span class="brand-dot">.ir</span></span>
+            <span class="brand-name ltr-inline" data-domain-display>amirmahdidavoudi<span class="brand-dot">.ir</span></span>
             <span class="brand-live-badge" aria-hidden="true">
               <span class="brand-live-dot"></span>
               <span class="ltr-inline">AI · DEV</span>
@@ -55,23 +60,145 @@
             <li class="nav-slider-holder" aria-hidden="true">
               <span class="nav-slider" id="navSlider"></span>
             </li>
-            <li>
-              <a href="#showcase" class="nav-link" data-section="showcase" data-i18n="nav.showcase">Overview</a>
+
+            <li class="mobile-drawer-head" aria-hidden="true">
+              <span class="mobile-drawer-tag" data-i18n="nav.drawerTag">QUICK NAVIGATION</span>
+              <span class="mobile-drawer-domain ltr-inline">
+                <span class="brand-live-dot"></span><span data-domain-plain>amirmahdidavoudi.ir</span>
+              </span>
             </li>
-            <li>
-              <a href="#experience" class="nav-link" data-section="experience" data-i18n="nav.experience">Experience</a>
+
+            <li style="--nav-i: 1;">
+              <a href="#showcase" class="nav-link" data-section="showcase">
+                <span class="nav-item-ico" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                    <polyline points="2 17 12 22 22 17" />
+                    <polyline points="2 12 12 17 22 12" />
+                  </svg>
+                </span>
+                <span class="nav-item-label" data-i18n="nav.showcase">Overview</span>
+                <span class="nav-item-arrow" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </span>
+              </a>
             </li>
-            <li>
-              <a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">Projects</a>
+
+            <li style="--nav-i: 2;">
+              <a href="#experience" class="nav-link" data-section="experience">
+                <span class="nav-item-ico" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                  </svg>
+                </span>
+                <span class="nav-item-label" data-i18n="nav.experience">Experience</span>
+                <span class="nav-item-arrow" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </span>
+              </a>
             </li>
-            <li>
-              <a href="#certificates" class="nav-link" data-section="certificates" data-i18n="nav.certificates">Certificates</a>
+
+            <li style="--nav-i: 3;">
+              <a href="#projects" class="nav-link" data-section="projects">
+                <span class="nav-item-ico" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                  </svg>
+                </span>
+                <span class="nav-item-label" data-i18n="nav.projects">Projects</span>
+                <span class="nav-item-arrow" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </span>
+              </a>
             </li>
-            <li>
-              <a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">Skills</a>
+
+            <li style="--nav-i: 4;">
+              <a href="#certificates" class="nav-link" data-section="certificates">
+                <span class="nav-item-ico" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="6" />
+                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                  </svg>
+                </span>
+                <span class="nav-item-label" data-i18n="nav.certificates">Certificates</span>
+                <span class="nav-item-arrow" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </span>
+              </a>
             </li>
-            <li class="nav-contact-mobile">
-              <a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">Contact</a>
+
+            <li style="--nav-i: 5;">
+              <a href="#skills" class="nav-link" data-section="skills">
+                <span class="nav-item-ico" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="2" />
+                    <rect x="9" y="9" width="6" height="6" />
+                    <path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 15h2M2 9h2M20 15h2M20 9h2" />
+                  </svg>
+                </span>
+                <span class="nav-item-label" data-i18n="nav.skills">Skills</span>
+                <span class="nav-item-arrow" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+
+            <li class="nav-contact-mobile" style="--nav-i: 6;">
+              <a href="#contact" class="nav-link" data-section="contact">
+                <span class="nav-item-ico" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 2L11 13" />
+                    <path d="M22 2l-7 20-4-9-9-4 20-7z" />
+                  </svg>
+                </span>
+                <span class="nav-item-label" data-i18n="nav.contact">Contact</span>
+                <span class="nav-item-arrow" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+
+            <li class="mobile-drawer-foot" style="--nav-i: 7;">
+              <a href="https://www.linkedin.com/in/amirmahdi-davoudi/" target="_blank" rel="noopener noreferrer"
+                class="mobile-social-chip">
+                <img src="assets/logos/linkedin.svg" alt="" width="15" height="15">
+                <span class="ltr-inline">LinkedIn</span>
+              </a>
+              <a href="https://github.com/amirce73" target="_blank" rel="noopener noreferrer"
+                class="mobile-social-chip">
+                <img src="assets/logos/github.svg" alt="" width="15" height="15">
+                <span class="ltr-inline">GitHub</span>
+              </a>
+              <a href="https://t.me/amirce73" target="_blank" rel="noopener noreferrer" class="mobile-social-chip">
+                <img src="assets/logos/telegram.svg" alt="" width="15" height="15">
+                <span class="ltr-inline">Telegram</span>
+              </a>
             </li>
           </ul>
         </nav>
@@ -110,10 +237,11 @@
 
           <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle navigation menu"
             aria-expanded="false" aria-controls="navLinks">
+            <span class="menu-toggle-glow" aria-hidden="true"></span>
             <span class="hamburger-bars" aria-hidden="true">
-              <span></span>
-              <span></span>
-              <span></span>
+              <span class="bar-top"></span>
+              <span class="bar-mid"></span>
+              <span class="bar-bot"></span>
             </span>
           </button>
         </div>
@@ -133,6 +261,11 @@
       <div class="container hero-layout">
         <!-- LEFT COLUMN: Profile Photo + The 3 Required Statements Directly Under Photo -->
         <div class="hero-identity-col">
+          <!-- Mobile-Only Prominent Name Above Profile Photo -->
+          <div class="mobile-hero-name-wrap" aria-hidden="true">
+            <span class="mobile-hero-name gradient-text" data-i18n="hero.name">Amir Mahdi Davoudi</span>
+          </div>
+
           <div class="profile-ring-outer">
             <div class="profile-ring-inner">
               <picture>
@@ -1018,11 +1151,11 @@
             </div>
           </article>
 
-          <!-- Project 7: amirce73.ir -->
+          <!-- Project 7: amirmahdidavoudi.ir -->
           <article class="project-card reveal" data-category="fullstack">
             <div class="project-preview">
-              <img src="assets/projects/amirce73-web.svg" alt="amirce73.ir 100 percent local portfolio schematic"
-                width="800" height="500" loading="lazy">
+              <img src="assets/projects/amirce73-web.svg"
+                alt="amirmahdidavoudi.ir 100 percent local portfolio schematic" width="800" height="500" loading="lazy">
             </div>
             <div class="project-body">
               <div class="project-meta-row">
@@ -1030,9 +1163,9 @@
                 <span class="project-date-pill" data-i18n="proj.7.date">2025 – 2026</span>
               </div>
               <div class="project-title-row">
-                <span class="brand-mark-box sm"><img src="assets/images/logo-sm.webp" alt="amirce73 logo" width="26"
-                    height="26"></span>
-                <h3 class="project-title" data-i18n="proj.7.title">amirce73.ir — Zero-Dependency Portfolio</h3>
+                <span class="brand-mark-box sm"><img src="assets/images/logo-sm.webp" alt="amirmahdidavoudi.ir logo"
+                    width="26" height="26"></span>
+                <h3 class="project-title" data-i18n="proj.7.title">amirmahdidavoudi.ir — Zero-Dependency Portfolio</h3>
               </div>
               <p class="project-desc" data-i18n-html="proj.7.desc">
                 100% self-hosted AI × Software portfolio in <strong class="skill">HTML5</strong>, <strong
@@ -1049,8 +1182,8 @@
                 <div class="project-actions">
                   <a href="https://github.com/amirce73/amirce73.ir" target="_blank" rel="noopener noreferrer"
                     class="action-link" data-i18n="proj.btnRepo">GitHub Repo ↗</a>
-                  <a href="https://amirce73.ir" target="_blank" rel="noopener noreferrer" class="action-link ghost"
-                    data-i18n="proj.btnLive">Visit Live Site ↗</a>
+                  <a href="https://amirmahdidavoudi.ir" id="proj7LiveLink" target="_blank" rel="noopener noreferrer"
+                    class="action-link ghost" data-i18n="proj.btnLive">Visit Live Site ↗</a>
                 </div>
               </div>
             </div>
@@ -1450,18 +1583,18 @@
         <div class="footer-affiliations" aria-label="Affiliated companies and universities">
           <img src="assets/logos/university-of-isfahan.webp" alt="University of Isfahan" class="uni-neon-mini"
             width="48" height="48" loading="lazy">
-          <span class="brand-mark-box sm neon-red"><img src="assets/logos/hamkaran.webp" alt="Hamkaran System"
-              width="26" height="26" loading="lazy"></span>
-          <span class="brand-mark-box sm neon-orange"><img src="assets/logos/aivecto.webp" alt="AIVecto" width="26"
-              height="26" loading="lazy"></span>
-          <span class="brand-mark-box sm light-pill neon-darkblue"><img src="assets/logos/footballit.webp"
-              alt="Footballit" width="26" height="26" loading="lazy"></span>
-          <span class="brand-mark-box sm neon-purple"><img src="assets/logos/kibehtar.webp" alt="KiBehtar" width="26"
-              height="26" loading="lazy"></span>
-          <span class="brand-mark-box sm neon-red"><img src="assets/logos/harvard.webp" alt="Harvard University"
-              width="26" height="26" loading="lazy"></span>
-          <span class="brand-mark-box sm neon-white"><img src="assets/logos/sharif.svg"
-              alt="Sharif University of Technology" width="26" height="26" loading="lazy"></span>
+          <span class="brand-mark-box footer-logo-box neon-red"><img src="assets/logos/hamkaran.webp"
+              alt="Hamkaran System" width="36" height="36" loading="lazy"></span>
+          <span class="brand-mark-box footer-logo-box neon-orange"><img src="assets/logos/aivecto.webp" alt="AIVecto"
+              width="36" height="36" loading="lazy"></span>
+          <span class="brand-mark-box footer-logo-box light-pill neon-darkblue"><img src="assets/logos/footballit.webp"
+              alt="Footballit" width="36" height="36" loading="lazy"></span>
+          <span class="brand-mark-box footer-logo-box neon-purple"><img src="assets/logos/kibehtar.webp" alt="KiBehtar"
+              width="36" height="36" loading="lazy"></span>
+          <span class="brand-mark-box footer-logo-box neon-red"><img src="assets/logos/harvard.webp"
+              alt="Harvard University" width="36" height="36" loading="lazy"></span>
+          <span class="brand-mark-box footer-logo-box neon-white"><img src="assets/logos/sharif.svg"
+              alt="Sharif University of Technology" width="36" height="36" loading="lazy"></span>
         </div>
 
         <div class="hero-cta-row">
@@ -1479,7 +1612,11 @@
       </div>
 
       <div class="footer-bottom">
-        <p data-i18n="footer.copy">Designed &amp; Engineered by Amir Mahdi Davoudi · 2027 Edition</p>
+        <div class="footer-copy-group">
+          <a href="https://amirmahdidavoudi.ir" id="footerDomainLink" class="footer-domain-pill ltr-inline"
+            data-domain-display>amirmahdidavoudi<span class="brand-dot">.ir</span></a>
+          <p data-i18n="footer.copy">Designed &amp; Engineered by Amir Mahdi Davoudi · 2027 Edition</p>
+        </div>
         <a href="#hero" class="back-to-top-btn" aria-label="Back to top">
           <span data-i18n="footer.top">Back to Top</span>
           <span class="top-arrow-orb" aria-hidden="true">

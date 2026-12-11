@@ -1,7 +1,7 @@
 {
-  "name": "amirce73-portfolio",
+  "name": "amirmahdidavoudi-portfolio",
   "version": "2.0.0",
-  "description": "Personal AI & Full-Stack Software Engineering Portfolio — Amir Mahdi Davoudi (amirce73.ir)",
+  "description": "Personal AI & Full-Stack Software Engineering Portfolio — Amir Mahdi Davoudi (amirmahdidavoudi.ir)",
   "private": true,
   "scripts": {
     "dev": "python -m http.server 8080",

@@ -276,6 +276,7 @@
     "nav.certificates": "گواهی‌ها",
     "nav.skills": "مهارت‌ها",
     "nav.contact": "تماس",
+    "nav.drawerTag": "منوی دسترسی سریع",
 
     "hero.status": "آماده همکاری تمام‌وقت · هوش مصنوعی و فول‌استک",
     "hero.name": "امیرمهدی داودی",
@@ -400,7 +401,7 @@
 
     "proj.7.badge": "پورتفولیوی مهندسی · متن‌باز",
     "proj.7.date": "۱۴۰۴ – ۱۴۰۵",
-    "proj.7.title": "amirce73.ir — سایت شخصی ۱۰۰٪ محلی",
+    "proj.7.title": "amirmahdidavoudi.ir — سایت شخصی ۱۰۰٪ محلی",
     "proj.7.desc": "پورتفولیوی AI × Software با <strong class=\"skill\">HTML5</strong>، <strong class=\"skill\">CSS3</strong> و <strong class=\"skill\">JavaScript</strong>، فونت محلی Vazirmatn و صفر وابستگی خارجی.",
 
     "proj.8.badge": "بازی دسکتاپ · JavaFX",
@@ -461,8 +462,54 @@
     I18N_EN[el.getAttribute("data-i18n-html")] = el.innerHTML;
   });
 
-  const urlLang = new URLSearchParams(window.location.search).get("lang");
+  /* ------------------------------------------------------------------------
+     3B. HOST-AWARE DUAL-DOMAIN BRANDING (amirmahdidavoudi.ir <-> amirce73.ir)
+     ------------------------------------------------------------------------ */
+  const urlParams = new URLSearchParams(window.location.search);
+  const hostName = (window.location.hostname || "").toLowerCase();
+  const domainOverride = (urlParams.get("domain") || "").toLowerCase();
+  const isLegacyDomain =
+    domainOverride.includes("amirce73") ||
+    hostName === "amirce73.ir" ||
+    hostName.endsWith(".amirce73.ir");
+
+  const ACTIVE_DOMAIN = isLegacyDomain
+    ? { full: "amirce73.ir", base: "amirce73", tld: ".ir", url: "https://amirce73.ir" }
+    : { full: "amirmahdidavoudi.ir", base: "amirmahdidavoudi", tld: ".ir", url: "https://amirmahdidavoudi.ir" };
+
+  function syncActiveDomainBranding() {
+    document.querySelectorAll("[data-domain-display]").forEach((el) => {
+      el.innerHTML = `${ACTIVE_DOMAIN.base}<span class="brand-dot">${ACTIVE_DOMAIN.tld}</span>`;
+    });
+    document.querySelectorAll("[data-domain-plain]").forEach((el) => {
+      el.textContent = ACTIVE_DOMAIN.full;
+    });
+
+    document.title = `Amir Mahdi Davoudi — AI & Full-Stack Software Engineer | ${ACTIVE_DOMAIN.full}`;
+    const canonicalEl = document.getElementById("canonicalLink");
+    if (canonicalEl) canonicalEl.setAttribute("href", `${ACTIVE_DOMAIN.url}/`);
+    const ogUrlEl = document.getElementById("ogUrlMeta");
+    if (ogUrlEl) ogUrlEl.setAttribute("content", `${ACTIVE_DOMAIN.url}/`);
+    const ogSiteEl = document.getElementById("ogSiteNameMeta");
+    if (ogSiteEl) ogSiteEl.setAttribute("content", ACTIVE_DOMAIN.full);
+
+    const footerDomainLink = document.getElementById("footerDomainLink");
+    if (footerDomainLink) footerDomainLink.setAttribute("href", ACTIVE_DOMAIN.url);
+    const proj7LiveLink = document.getElementById("proj7LiveLink");
+    if (proj7LiveLink) proj7LiveLink.setAttribute("href", ACTIVE_DOMAIN.url);
+
+    I18N_EN["proj.7.title"] = `${ACTIVE_DOMAIN.full} — Zero-Dependency Portfolio`;
+    I18N_FA["proj.7.title"] = `${ACTIVE_DOMAIN.full} — سایت شخصی ۱۰۰٪ محلی`;
+
+    const proj7TitleEl = document.querySelector('[data-i18n="proj.7.title"]');
+    if (proj7TitleEl && currentLang === "en") {
+      proj7TitleEl.textContent = I18N_EN["proj.7.title"];
+    }
+  }
+
+  const urlLang = urlParams.get("lang");
   let currentLang = urlLang === "fa" || urlLang === "en" ? urlLang : localStorage.getItem("amirce73_lang") || "en";
+  syncActiveDomainBranding();
 
   const TYPED_PHRASES = {
     en: [
@@ -751,18 +798,33 @@
     }
   }
 
-  function closeMobileMenu() {
+  const mobileNavBackdrop = document.getElementById("mobileNavBackdrop");
+
+  function setMobileMenuOpen(open) {
     if (!navLinksContainer || !menuToggle) return;
-    navLinksContainer.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
+    navLinksContainer.classList.toggle("open", open);
+    menuToggle.setAttribute("aria-expanded", String(open));
+    if (mobileNavBackdrop) {
+      mobileNavBackdrop.classList.toggle("open", open);
+    }
+  }
+
+  function closeMobileMenu() {
+    setMobileMenuOpen(false);
   }
 
   if (menuToggle && navLinksContainer) {
     menuToggle.addEventListener("click", () => {
-      const open = navLinksContainer.classList.toggle("open");
-      menuToggle.setAttribute("aria-expanded", String(open));
+      const nextOpen = !navLinksContainer.classList.contains("open");
+      setMobileMenuOpen(nextOpen);
     });
     navLinks.forEach((a) => a.addEventListener("click", closeMobileMenu));
+    navLinksContainer.querySelectorAll(".mobile-social-chip").forEach((a) =>
+      a.addEventListener("click", closeMobileMenu)
+    );
+    if (mobileNavBackdrop) {
+      mobileNavBackdrop.addEventListener("click", closeMobileMenu);
+    }
     document.addEventListener("click", (e) => {
       if (
         navLinksContainer.classList.contains("open") &&
@@ -772,6 +834,15 @@
         closeMobileMenu();
       }
     });
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 1020 && navLinksContainer.classList.contains("open")) {
+        closeMobileMenu();
+      }
+    }, { passive: true });
+  }
+
+  if (new URLSearchParams(window.location.search).get("menu") === "open") {
+    setMobileMenuOpen(true);
   }
 
   const sections = Array.from(document.querySelectorAll("main section[id]"));
