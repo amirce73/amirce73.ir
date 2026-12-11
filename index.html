@@ -33,50 +33,110 @@
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- ==================== STICKY MINIMAL NAVIGATION ==================== -->
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a href="#hero" class="brand" aria-label="Amir Mahdi Davoudi Home">
-        <img src="assets/images/logo-sm.webp" alt="amirce73 brand logo" class="brand-logo" width="36" height="36">
-        <span class="brand-name ltr-inline">amirce73<span class="brand-dot">.ir</span></span>
-      </a>
+  <!-- ==================== FLOATING GLASS COMMAND NAVIGATION ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container">
+      <div class="nav-shell">
+        <a href="#hero" class="brand" aria-label="Amir Mahdi Davoudi Home">
+          <span class="brand-logo-wrap">
+            <img src="assets/images/logo-sm.webp" alt="amirce73 brand logo" class="brand-logo" width="32" height="32">
+          </span>
+          <span class="brand-meta">
+            <span class="brand-name ltr-inline">amirce73<span class="brand-dot">.ir</span></span>
+            <span class="brand-live-badge" aria-hidden="true">
+              <span class="brand-live-dot"></span>
+              <span class="ltr-inline">AI · DEV</span>
+            </span>
+          </span>
+        </a>
 
-      <nav aria-label="Primary navigation">
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#showcase" class="nav-link" data-i18n="nav.showcase">Overview</a></li>
-          <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a></li>
-          <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a></li>
-          <li><a href="#certificates" class="nav-link" data-i18n="nav.certificates">Certificates</a></li>
-          <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a></li>
-          <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
-        </ul>
-      </nav>
+        <nav class="nav-dock-wrap" aria-label="Primary navigation">
+          <ul class="nav-links" id="navLinks">
+            <li class="nav-slider-holder" aria-hidden="true">
+              <span class="nav-slider" id="navSlider"></span>
+            </li>
+            <li>
+              <a href="#showcase" class="nav-link" data-section="showcase">
+                <span class="nav-idx ltr-inline" aria-hidden="true">01</span>
+                <span data-i18n="nav.showcase">Overview</span>
+              </a>
+            </li>
+            <li>
+              <a href="#experience" class="nav-link" data-section="experience">
+                <span class="nav-idx ltr-inline" aria-hidden="true">02</span>
+                <span data-i18n="nav.experience">Experience</span>
+              </a>
+            </li>
+            <li>
+              <a href="#projects" class="nav-link" data-section="projects">
+                <span class="nav-idx ltr-inline" aria-hidden="true">03</span>
+                <span data-i18n="nav.projects">Projects</span>
+              </a>
+            </li>
+            <li>
+              <a href="#certificates" class="nav-link" data-section="certificates">
+                <span class="nav-idx ltr-inline" aria-hidden="true">04</span>
+                <span data-i18n="nav.certificates">Certificates</span>
+              </a>
+            </li>
+            <li>
+              <a href="#skills" class="nav-link" data-section="skills">
+                <span class="nav-idx ltr-inline" aria-hidden="true">05</span>
+                <span data-i18n="nav.skills">Skills</span>
+              </a>
+            </li>
+            <li class="nav-contact-mobile">
+              <a href="#contact" class="nav-link" data-section="contact">
+                <span class="nav-idx ltr-inline" aria-hidden="true">06</span>
+                <span data-i18n="nav.contact">Contact</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
 
-      <div class="nav-actions">
-        <button type="button" class="icon-btn" id="langToggle" aria-label="Switch language between English and Persian">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" />
-            <line x1="2" y1="12" x2="22" y2="12" />
-            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-          </svg>
-          <span id="langLabel">فارسی</span>
-        </button>
+        <div class="nav-actions">
+          <div class="nav-utils">
+            <button type="button" class="icon-btn lang-btn" id="langToggle"
+              aria-label="Switch language between English and Persian">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+              <span id="langLabel">فارسی</span>
+            </button>
 
-        <button type="button" class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle dark and light theme">
-          <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg>
-        </button>
+            <button type="button" class="icon-btn theme-toggle" id="themeToggle"
+              aria-label="Toggle dark and light theme">
+              <svg id="themeIcon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg>
+            </button>
+          </div>
 
-        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle navigation menu"
-          aria-expanded="false" aria-controls="navLinks">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="3" y1="6" x2="21" y2="6" />
-            <line x1="3" y1="12" x2="21" y2="12" />
-            <line x1="3" y1="18" x2="21" y2="18" />
-          </svg>
-        </button>
+          <a href="#contact" class="nav-cta-btn" id="navContactCta" data-section="contact">
+            <span class="nav-cta-shine" aria-hidden="true"></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 2L11 13" />
+              <path d="M22 2l-7 20-4-9-9-4 20-7z" />
+            </svg>
+            <span data-i18n="nav.contact">Contact</span>
+          </a>
+
+          <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle navigation menu"
+            aria-expanded="false" aria-controls="navLinks">
+            <span class="hamburger-bars" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
+
+        <div class="nav-progress-beam" aria-hidden="true">
+          <span id="navProgressFill"></span>
+        </div>
       </div>
     </div>
   </header>
@@ -100,10 +160,10 @@
             </div>
           </div>
 
-          <!-- Requirement 2: Three Concise Statements Directly Below Photo with Logos -->
+          <!-- Requirement 2: Four Concise Statements Directly Below Photo with Neon Logos -->
           <ul class="identity-statements" aria-label="Core professional highlights">
             <li class="identity-item">
-              <span class="brand-mark-box sm">
+              <span class="brand-mark-box sm neon-red">
                 <img src="assets/logos/hamkaran.webp" alt="Hamkaran System logo" width="26" height="26">
               </span>
               <span data-i18n-html="hero.stmt1">
@@ -113,7 +173,7 @@
             </li>
 
             <li class="identity-item">
-              <span class="brand-mark-box sm">
+              <span class="brand-mark-box sm neon-orange">
                 <img src="assets/logos/aivecto.webp" alt="AIVecto logo" width="26" height="26">
               </span>
               <span data-i18n-html="hero.stmt2">
@@ -122,10 +182,40 @@
               </span>
             </li>
 
-            <li class="identity-item">
+            <!-- EN Merged Academic Row (keeps Hero compact so bottom marquee is visible above the fold) -->
+            <li class="identity-item en-only-item">
+              <span class="tri-logo-stack" aria-hidden="true">
+                <img src="assets/logos/university-of-isfahan.webp" class="neon-cyan" alt="University of Isfahan"
+                  width="24" height="24">
+                <img src="assets/logos/harvard.webp" class="neon-red" alt="Harvard University" width="24" height="24">
+                <img src="assets/logos/sharif.svg" class="neon-white" alt="Sharif University of Technology" width="24"
+                  height="24">
+              </span>
+              <span>
+                <strong class="skill">Computer Engineering</strong> student at <strong class="co-name">University of
+                  Isfahan</strong>; credentials from <strong class="co-name">Harvard</strong> &amp; <strong
+                  class="co-name">Sharif Univ.</strong>
+              </span>
+            </li>
+
+            <!-- FA Separate Academic Rows -->
+            <li class="identity-item fa-only-item">
+              <span class="brand-mark-box sm neon-cyan">
+                <img src="assets/logos/university-of-isfahan.webp" alt="University of Isfahan logo" width="26"
+                  height="26">
+              </span>
+              <span data-i18n-html="hero.stmt4">
+                I am a <strong class="skill">Computer Engineering</strong> student at <strong class="co-name">University
+                  of Isfahan</strong>.
+              </span>
+            </li>
+
+            <li class="identity-item fa-only-item">
               <span class="dual-logo-stack" aria-hidden="true">
-                <img src="assets/logos/harvard.svg" alt="Harvard University emblem" width="28" height="28">
-                <img src="assets/logos/sharif.svg" alt="Sharif University of Technology emblem" width="28" height="28">
+                <img src="assets/logos/harvard.webp" class="neon-red" alt="Harvard University emblem" width="28"
+                  height="28">
+                <img src="assets/logos/sharif.svg" class="neon-white" alt="Sharif University of Technology emblem"
+                  width="28" height="28">
               </span>
               <span data-i18n-html="hero.stmt3">
                 I hold credentials from <strong class="co-name">Harvard University</strong> and <strong
@@ -143,10 +233,8 @@
               <span data-i18n="hero.status">Open to Full-Time AI &amp; Full-Stack Roles</span>
             </span>
             <span class="loc-group" aria-label="Work locations">
-              <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
-                  data-i18n="loc.isfahan">Isfahan</span></span>
-              <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
-                  data-i18n="loc.tehran">Tehran</span></span>
+              <span class="loc-pill"><span data-i18n="loc.isfahan">Isfahan</span></span>
+              <span class="loc-pill"><span data-i18n="loc.tehran">Tehran</span></span>
               <span class="loc-pill"><img src="assets/logos/tech/loc-germany.svg" alt="" width="14" height="14"><span
                   data-i18n="loc.germany">Germany (Remote)</span></span>
             </span>
@@ -164,10 +252,10 @@
             <span class="typed-cursor" aria-hidden="true"></span>
           </div>
 
-          <div class="hero-cta-row">
+          <div class="hero-cta-row hero-single-row">
             <a href="#projects" class="btn btn-primary">
               <span data-i18n="hero.ctaProjects">Explore Projects</span>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
                 aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12" />
                 <polyline points="12 5 19 12 12 19" />
@@ -176,15 +264,15 @@
             <a href="#experience" class="btn btn-secondary" data-i18n="hero.ctaExperience">Full Experience</a>
             <a href="https://www.linkedin.com/in/amirmahdi-davoudi/" target="_blank" rel="noopener noreferrer"
               class="social-pill">
-              <img src="assets/logos/linkedin.svg" alt="LinkedIn logo" width="17" height="17">
+              <img src="assets/logos/linkedin.svg" alt="LinkedIn logo" width="16" height="16">
               <span class="ltr-inline">LinkedIn</span>
             </a>
             <a href="https://github.com/amirce73" target="_blank" rel="noopener noreferrer" class="social-pill">
-              <img src="assets/logos/github.svg" alt="GitHub logo" width="17" height="17">
+              <img src="assets/logos/github.svg" alt="GitHub logo" width="16" height="16">
               <span class="ltr-inline">GitHub</span>
             </a>
             <a href="https://t.me/amirce73" target="_blank" rel="noopener noreferrer" class="social-pill">
-              <img src="assets/logos/telegram.svg" alt="Telegram logo" width="17" height="17">
+              <img src="assets/logos/telegram.svg" alt="Telegram logo" width="16" height="16">
               <span class="ltr-inline">Telegram</span>
             </a>
           </div>
@@ -193,12 +281,19 @@
           <div class="career-strip-box" aria-label="Active work experience summary">
             <div class="career-strip-head">
               <span data-i18n="hero.careerHead">Active Work Experience · Snapshot</span>
-              <a href="#experience" class="cert-link" data-i18n="hero.careerAll">Details ↓</a>
+              <a href="#experience" class="career-details-btn">
+                <span data-i18n="hero.careerAll">View Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <polyline points="19 12 12 19 5 12" />
+                </svg>
+              </a>
             </div>
             <div class="career-strip-grid">
               <a href="#experience" class="career-pill">
-                <span class="brand-mark-box sm"><img src="assets/logos/hamkaran.webp" alt="Hamkaran System" width="26"
-                    height="26"></span>
+                <span class="brand-mark-box sm neon-red"><img src="assets/logos/hamkaran.webp" alt="Hamkaran System"
+                    width="26" height="26"></span>
                 <span class="career-pill-info">
                   <strong class="career-pill-co" data-i18n="career.1.co">Hamkaran System</strong>
                   <span class="career-pill-role" data-i18n="career.1.role">Backend · .NET / C#</span>
@@ -207,8 +302,8 @@
               </a>
 
               <a href="#experience" class="career-pill">
-                <span class="brand-mark-box sm"><img src="assets/logos/aivecto.webp" alt="AIVecto" width="26"
-                    height="26"></span>
+                <span class="brand-mark-box sm neon-orange"><img src="assets/logos/aivecto.webp" alt="AIVecto"
+                    width="26" height="26"></span>
                 <span class="career-pill-info">
                   <strong class="career-pill-co" data-i18n="career.2.co">AIVecto</strong>
                   <span class="career-pill-role" data-i18n="career.2.role">AI Engineer · OpenCV</span>
@@ -217,8 +312,8 @@
               </a>
 
               <a href="#experience" class="career-pill">
-                <span class="brand-mark-box sm light-pill"><img src="assets/logos/footballit.webp" alt="Footballit"
-                    width="26" height="26"></span>
+                <span class="brand-mark-box sm light-pill neon-darkblue"><img src="assets/logos/footballit.webp"
+                    alt="Footballit" width="26" height="26"></span>
                 <span class="career-pill-info">
                   <strong class="career-pill-co" data-i18n="career.3.co">Footballit</strong>
                   <span class="career-pill-role" data-i18n="career.3.role">Full-Stack · React + .NET</span>
@@ -227,8 +322,8 @@
               </a>
 
               <a href="#experience" class="career-pill">
-                <span class="brand-mark-box sm"><img src="assets/logos/kibehtar.webp" alt="KiBehtar" width="26"
-                    height="26"></span>
+                <span class="brand-mark-box sm neon-purple"><img src="assets/logos/kibehtar.webp" alt="KiBehtar"
+                    width="26" height="26"></span>
                 <span class="career-pill-info">
                   <strong class="career-pill-co" data-i18n="career.4.co">KiBehtar</strong>
                   <span class="career-pill-role" data-i18n="career.4.role">Full-Stack · Django + React</span>
@@ -241,65 +336,69 @@
       </div>
     </section>
 
-    <!-- ==================== AUTO-SCROLLING BRAND & TECH LOGO MARQUEE (Req 11 & 14) ==================== -->
+    <!-- ==================== SEAMLESS INFINITE BRAND & TECH LOGO MARQUEE ==================== -->
     <div class="marquee-band" aria-label="Companies, universities, and core technologies">
       <div class="marquee-track">
-        <!-- Set 1 -->
-        <span class="marquee-chip"><img src="assets/logos/hamkaran.webp" alt="" width="22" height="22">Hamkaran
-          System</span>
-        <span class="marquee-chip"><img src="assets/logos/aivecto.webp" alt="" width="22" height="22">AIVecto ·
-          Germany</span>
-        <span class="marquee-chip"><img src="assets/logos/footballit.webp" class="light-circle" alt="" width="22"
-            height="22">Footballit</span>
-        <span class="marquee-chip"><img src="assets/logos/kibehtar.webp" alt="" width="22" height="22">KiBehtar</span>
-        <span class="marquee-chip"><img src="assets/logos/university-of-isfahan.webp" alt="" width="22"
-            height="22">University of Isfahan</span>
-        <span class="marquee-chip"><img src="assets/logos/harvard.svg" alt="" width="22" height="22">Harvard CS50</span>
-        <span class="marquee-chip"><img src="assets/logos/sharif.svg" alt="" width="22" height="22">Sharif ICPC</span>
-        <span class="marquee-chip"><img src="assets/logos/tech/python.svg" alt="" width="22" height="22">Python</span>
-        <span class="marquee-chip"><img src="assets/logos/tech/opencv.svg" alt="" width="22" height="22">OpenCV</span>
-        <span class="marquee-chip"><img src="assets/logos/tech/pytorch.svg" alt="" width="22" height="22">PyTorch</span>
-        <span class="marquee-chip"><img src="assets/logos/tech/csharp.svg" alt="" width="22" height="22">C# /
-          .NET</span>
-        <span class="marquee-chip"><img src="assets/logos/tech/django.svg" alt="" width="22" height="22">Django</span>
-        <span class="marquee-chip"><img src="assets/logos/tech/react.svg" alt="" width="22" height="22">React</span>
-        <span class="marquee-chip"><img src="assets/logos/tech/typescript.svg" alt="" width="22"
-            height="22">TypeScript</span>
-        <span class="marquee-chip"><img src="assets/logos/tech/graphql.svg" alt="" width="22" height="22">GraphQL</span>
-        <span class="marquee-chip"><img src="assets/logos/tech/azure.svg" alt="" width="22" height="22">Azure</span>
-        <!-- Set 2 (Seamless Loop Duplicate) -->
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/hamkaran.webp" alt="" width="22"
-            height="22">Hamkaran System</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/aivecto.webp" alt="" width="22"
-            height="22">AIVecto · Germany</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/footballit.webp" class="light-circle"
-            alt="" width="22" height="22">Footballit</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/kibehtar.webp" alt="" width="22"
-            height="22">KiBehtar</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/university-of-isfahan.webp" alt=""
-            width="22" height="22">University of Isfahan</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/harvard.svg" alt="" width="22"
-            height="22">Harvard CS50</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/sharif.svg" alt="" width="22"
-            height="22">Sharif ICPC</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/python.svg" alt="" width="22"
-            height="22">Python</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/opencv.svg" alt="" width="22"
-            height="22">OpenCV</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/pytorch.svg" alt="" width="22"
-            height="22">PyTorch</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/csharp.svg" alt="" width="22"
-            height="22">C# / .NET</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/django.svg" alt="" width="22"
-            height="22">Django</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/react.svg" alt="" width="22"
-            height="22">React</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/typescript.svg" alt="" width="22"
-            height="22">TypeScript</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/graphql.svg" alt="" width="22"
-            height="22">GraphQL</span>
-        <span class="marquee-chip" aria-hidden="true"><img src="assets/logos/tech/azure.svg" alt="" width="22"
-            height="22">Azure</span>
+        <!-- Group 1 -->
+        <div class="marquee-group">
+          <span class="marquee-chip"><img src="assets/logos/hamkaran.webp" class="neon-red" alt="" width="22"
+              height="22">Hamkaran System</span>
+          <span class="marquee-chip"><img src="assets/logos/aivecto.webp" class="neon-orange" alt="" width="22"
+              height="22">AIVecto · Germany</span>
+          <span class="marquee-chip"><img src="assets/logos/footballit.webp" class="light-circle neon-darkblue" alt=""
+              width="22" height="22">Footballit</span>
+          <span class="marquee-chip"><img src="assets/logos/kibehtar.webp" class="neon-purple" alt="" width="22"
+              height="22">KiBehtar</span>
+          <span class="marquee-chip"><img src="assets/logos/university-of-isfahan.webp" class="neon-cyan" alt=""
+              width="22" height="22">University of Isfahan</span>
+          <span class="marquee-chip"><img src="assets/logos/harvard.webp" class="neon-red" alt="" width="22"
+              height="22">Harvard CS50</span>
+          <span class="marquee-chip"><img src="assets/logos/sharif.svg" class="neon-white" alt="" width="22"
+              height="22">Sharif ICPC</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/python.svg" alt="" width="22" height="22">Python</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/opencv.svg" alt="" width="22" height="22">OpenCV</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/pytorch.svg" alt="" width="22"
+              height="22">PyTorch</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/csharp.svg" alt="" width="22" height="22">C# /
+            .NET</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/django.svg" alt="" width="22" height="22">Django</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/react.svg" alt="" width="22" height="22">React</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/typescript.svg" alt="" width="22"
+              height="22">TypeScript</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/graphql.svg" alt="" width="22"
+              height="22">GraphQL</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/azure.svg" alt="" width="22" height="22">Azure</span>
+        </div>
+        <!-- Group 2 (Exact Duplicate — Zero Empty Gap Infinite Loop) -->
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-chip"><img src="assets/logos/hamkaran.webp" class="neon-red" alt="" width="22"
+              height="22">Hamkaran System</span>
+          <span class="marquee-chip"><img src="assets/logos/aivecto.webp" class="neon-orange" alt="" width="22"
+              height="22">AIVecto · Germany</span>
+          <span class="marquee-chip"><img src="assets/logos/footballit.webp" class="light-circle neon-darkblue" alt=""
+              width="22" height="22">Footballit</span>
+          <span class="marquee-chip"><img src="assets/logos/kibehtar.webp" class="neon-purple" alt="" width="22"
+              height="22">KiBehtar</span>
+          <span class="marquee-chip"><img src="assets/logos/university-of-isfahan.webp" class="neon-cyan" alt=""
+              width="22" height="22">University of Isfahan</span>
+          <span class="marquee-chip"><img src="assets/logos/harvard.webp" class="neon-red" alt="" width="22"
+              height="22">Harvard CS50</span>
+          <span class="marquee-chip"><img src="assets/logos/sharif.svg" class="neon-white" alt="" width="22"
+              height="22">Sharif ICPC</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/python.svg" alt="" width="22" height="22">Python</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/opencv.svg" alt="" width="22" height="22">OpenCV</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/pytorch.svg" alt="" width="22"
+              height="22">PyTorch</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/csharp.svg" alt="" width="22" height="22">C# /
+            .NET</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/django.svg" alt="" width="22" height="22">Django</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/react.svg" alt="" width="22" height="22">React</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/typescript.svg" alt="" width="22"
+              height="22">TypeScript</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/graphql.svg" alt="" width="22"
+              height="22">GraphQL</span>
+          <span class="marquee-chip"><img src="assets/logos/tech/azure.svg" alt="" width="22" height="22">Azure</span>
+        </div>
       </div>
     </div>
 
@@ -427,25 +526,54 @@
               </div>
             </div>
 
-            <div class="tag-row">
-              <span class="tech-pill"><img src="assets/logos/tech/algorithms.svg" class="tech-ico"
-                  alt="">Algorithms</span>
+            <div class="tag-row compact-tags" aria-label="Programming languages and frameworks">
+              <span class="tech-pill"><img src="assets/logos/tech/python.svg" class="tech-ico" alt="">Python</span>
+              <span class="tech-pill"><img src="assets/logos/tech/csharp.svg" class="tech-ico" alt="">C#</span>
+              <span class="tech-pill"><img src="assets/logos/tech/typescript.svg" class="tech-ico"
+                  alt="">TypeScript</span>
+              <span class="tech-pill"><img src="assets/logos/tech/javascript.svg" class="tech-ico"
+                  alt="">JavaScript</span>
+              <span class="tech-pill"><img src="assets/logos/tech/java.svg" class="tech-ico" alt="">Java</span>
               <span class="tech-pill"><img src="assets/logos/tech/cpp.svg" class="tech-ico" alt="">C++</span>
               <span class="tech-pill"><img src="assets/logos/tech/c.svg" class="tech-ico" alt="">C</span>
-              <span class="tech-pill"><img src="assets/logos/tech/java.svg" class="tech-ico" alt="">Java OOP</span>
-              <span class="tech-pill"><img src="assets/logos/tech/python.svg" class="tech-ico" alt="">Python AI</span>
+              <span class="tech-pill"><img src="assets/logos/tech/sqlserver.svg" class="tech-ico" alt="">SQL</span>
+              <span class="tech-pill"><img src="assets/logos/tech/html5.svg" class="tech-ico" alt="">HTML5</span>
+              <span class="tech-pill"><img src="assets/logos/tech/css3.svg" class="tech-ico" alt="">CSS3</span>
+              <span class="tech-pill"><img src="assets/logos/tech/aspnet.svg" class="tech-ico" alt="">ASP.NET
+                Core</span>
+              <span class="tech-pill"><img src="assets/logos/tech/dotnet.svg" class="tech-ico" alt="">.NET</span>
+              <span class="tech-pill"><img src="assets/logos/tech/django.svg" class="tech-ico" alt="">Django</span>
+              <span class="tech-pill"><img src="assets/logos/tech/drf.svg" class="tech-ico" alt="">DRF</span>
+              <span class="tech-pill"><img src="assets/logos/tech/fastapi.svg" class="tech-ico" alt="">FastAPI</span>
+              <span class="tech-pill"><img src="assets/logos/tech/react.svg" class="tech-ico" alt="">React 19</span>
+              <span class="tech-pill"><img src="assets/logos/tech/tailwind.svg" class="tech-ico" alt="">Tailwind
+                CSS</span>
+              <span class="tech-pill"><img src="assets/logos/tech/bootstrap.svg" class="tech-ico" alt="">Bootstrap
+                5</span>
+              <span class="tech-pill"><img src="assets/logos/tech/capacitor.svg" class="tech-ico" alt="">Capacitor
+                8</span>
+              <span class="tech-pill"><img src="assets/logos/tech/javafx.svg" class="tech-ico" alt="">JavaFX</span>
+              <span class="tech-pill"><img src="assets/logos/tech/opencv.svg" class="tech-ico" alt="">OpenCV</span>
+              <span class="tech-pill"><img src="assets/logos/tech/pytorch.svg" class="tech-ico" alt="">PyTorch</span>
+              <span class="tech-pill"><img src="assets/logos/tech/mediapipe.svg" class="tech-ico"
+                  alt="">MediaPipe</span>
+              <span class="tech-pill"><img src="assets/logos/tech/graphql.svg" class="tech-ico" alt="">GraphQL</span>
+              <span class="tech-pill"><img src="assets/logos/tech/apollo.svg" class="tech-ico" alt="">Apollo</span>
+              <span class="tech-pill"><img src="assets/logos/tech/algorithms.svg" class="tech-ico"
+                  alt="">Algorithms</span>
             </div>
 
             <div class="credentials-mini-strip">
               <a href="#certificates" class="cred-mini-badge">
-                <img src="assets/logos/harvard.svg" alt="Harvard University" width="32" height="32">
+                <img src="assets/logos/harvard.webp" class="neon-red" alt="Harvard University" width="32" height="32">
                 <div>
                   <strong data-i18n="edu.cred1Title">Harvard CS50</strong>
                   <span data-i18n="edu.cred1Sub">CS50x &amp; CS50 Python</span>
                 </div>
               </a>
               <a href="#certificates" class="cred-mini-badge">
-                <img src="assets/logos/sharif.svg" alt="Sharif University of Technology" width="32" height="32">
+                <img src="assets/logos/sharif.svg" class="neon-white" alt="Sharif University of Technology" width="32"
+                  height="32">
                 <div>
                   <strong data-i18n="edu.cred2Title">ICPC · Sharif Univ.</strong>
                   <span data-i18n="edu.cred2Sub">2025 Regional Honoree</span>
@@ -476,14 +604,13 @@
           <article class="exp-card reveal">
             <div class="exp-top">
               <div class="exp-identity">
-                <span class="brand-mark-box"><img src="assets/logos/hamkaran.webp" alt="Hamkaran System logo" width="36"
-                    height="36"></span>
+                <span class="brand-mark-box neon-red"><img src="assets/logos/hamkaran.webp" alt="Hamkaran System logo"
+                    width="36" height="36"></span>
                 <div>
                   <h3 class="exp-role"><strong data-i18n="exp.1.role">Backend Developer</strong></h3>
                   <div class="exp-company-row">
                     <strong class="exp-company" data-i18n="exp.1.co">Hamkaran System (همکاران سیستم)</strong>
-                    <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
-                        data-i18n="loc.tehran">Tehran</span></span>
+                    <span class="loc-pill"><span data-i18n="loc.tehran">Tehran</span></span>
                   </div>
                 </div>
               </div>
@@ -512,16 +639,15 @@
           <article class="exp-card reveal">
             <div class="exp-top">
               <div class="exp-identity">
-                <span class="brand-mark-box"><img src="assets/logos/aivecto.webp" alt="AIVecto logo" width="36"
-                    height="36"></span>
+                <span class="brand-mark-box neon-orange"><img src="assets/logos/aivecto.webp" alt="AIVecto logo"
+                    width="36" height="36"></span>
                 <div>
                   <h3 class="exp-role"><strong data-i18n="exp.2.role">AI (OpenCV) Developer</strong></h3>
                   <div class="exp-company-row">
                     <strong class="exp-company" data-i18n="exp.2.co">AIVecto (German Company)</strong>
                     <span class="loc-pill"><img src="assets/logos/tech/loc-germany.svg" alt="" width="14"
                         height="14"><span data-i18n="loc.germany">Germany (Remote)</span></span>
-                    <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
-                        data-i18n="loc.isfahan">Isfahan</span></span>
+                    <span class="loc-pill"><span data-i18n="loc.isfahan">Isfahan</span></span>
                   </div>
                 </div>
               </div>
@@ -529,7 +655,8 @@
             </div>
             <ul class="exp-bullets">
               <li data-i18n-html="exp.2.b1">Developing production image &amp; text AI models remotely for Germany using
-                <strong class="skill">Python</strong> and <strong class="skill">OpenCV</strong>.</li>
+                <strong class="skill">Python</strong> and <strong class="skill">OpenCV</strong>.
+              </li>
               <li data-i18n-html="exp.2.b2">Building <strong class="skill">Deep Learning</strong>, <strong
                   class="skill">Machine Learning</strong>, and analytics pipelines with <strong
                   class="skill">NumPy</strong> &amp; <strong class="skill">Pandas</strong>.</li>
@@ -551,15 +678,14 @@
           <article class="exp-card reveal">
             <div class="exp-top">
               <div class="exp-identity">
-                <span class="brand-mark-box light-pill"><img src="assets/logos/footballit.webp" alt="Footballit logo"
-                    width="36" height="36"></span>
+                <span class="brand-mark-box light-pill neon-darkblue"><img src="assets/logos/footballit.webp"
+                    alt="Footballit logo" width="36" height="36"></span>
                 <div>
                   <h3 class="exp-role"><strong data-i18n="exp.3.role">Full-Stack Developer (Front-End +
                       Back-End)</strong></h3>
                   <div class="exp-company-row">
                     <strong class="exp-company" data-i18n="exp.3.co">Footballit Platform (سامانه فوتبالیت)</strong>
-                    <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
-                        data-i18n="loc.isfahan">Isfahan</span></span>
+                    <span class="loc-pill"><span data-i18n="loc.isfahan">Isfahan</span></span>
                   </div>
                 </div>
               </div>
@@ -594,14 +720,13 @@
           <article class="exp-card reveal">
             <div class="exp-top">
               <div class="exp-identity">
-                <span class="brand-mark-box"><img src="assets/logos/kibehtar.webp" alt="KiBehtar logo" width="36"
-                    height="36"></span>
+                <span class="brand-mark-box neon-purple"><img src="assets/logos/kibehtar.webp" alt="KiBehtar logo"
+                    width="36" height="36"></span>
                 <div>
                   <h3 class="exp-role"><strong data-i18n="exp.4.role">Full-Stack Developer</strong></h3>
                   <div class="exp-company-row">
                     <strong class="exp-company" data-i18n="exp.4.co">KiBehtar (کی‌بهتر)</strong>
-                    <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
-                        data-i18n="loc.isfahan">Isfahan</span></span>
+                    <span class="loc-pill"><span data-i18n="loc.isfahan">Isfahan</span></span>
                   </div>
                 </div>
               </div>
@@ -610,7 +735,8 @@
             <ul class="exp-bullets">
               <li data-i18n-html="exp.4.b1">Developing server-side <strong class="skill">Back-End</strong> services with
                 <strong class="skill">Python</strong>, <strong class="skill">Django</strong>, and <strong
-                  class="skill">PostgreSQL</strong>.</li>
+                  class="skill">PostgreSQL</strong>.
+              </li>
               <li data-i18n-html="exp.4.b2">Connecting <strong class="skill">React</strong> front-end interfaces to APIs
                 and validating end-to-end database reliability.</li>
             </ul>
@@ -792,8 +918,8 @@
                 <span class="project-date-pill" data-i18n="proj.4.date">Jul 2026 – Present</span>
               </div>
               <div class="project-title-row">
-                <span class="brand-mark-box sm light-pill"><img src="assets/logos/footballit.webp" alt="Footballit logo"
-                    width="26" height="26"></span>
+                <span class="brand-mark-box sm light-pill neon-darkblue"><img src="assets/logos/footballit.webp"
+                    alt="Footballit logo" width="26" height="26"></span>
                 <h3 class="project-title" data-i18n="proj.4.title">Footballit Platform (سامانه فوتبالیت)</h3>
               </div>
               <p class="project-desc" data-i18n-html="proj.4.desc">
@@ -836,8 +962,8 @@
                 <span class="project-date-pill" data-i18n="proj.5.date">Dec 2025</span>
               </div>
               <div class="project-title-row">
-                <span class="brand-mark-box sm"><img src="assets/logos/kibehtar.webp" alt="KiBehtar logo" width="26"
-                    height="26"></span>
+                <span class="brand-mark-box sm neon-purple"><img src="assets/logos/kibehtar.webp" alt="KiBehtar logo"
+                    width="26" height="26"></span>
                 <h3 class="project-title" data-i18n="proj.5.title">KiBehtar App — PWA, Android &amp; GraphQL</h3>
               </div>
               <p class="project-desc" data-i18n-html="proj.5.desc">
@@ -1018,7 +1144,7 @@
               <div class="cert-issuer-row">
                 <span class="cert-issuer-brand">
                   <img src="assets/logos/icpc.svg" alt="ICPC" width="22" height="22">
-                  <img src="assets/logos/sharif.svg" alt="Sharif University" width="22" height="22">
+                  <img src="assets/logos/sharif.svg" class="neon-white" alt="Sharif University" width="22" height="22">
                   <span data-i18n="cert.1.issuer">ICPC · Sharif Univ.</span>
                 </span>
                 <span class="cert-date" data-i18n="cert.1.date">12 Nov 2025</span>
@@ -1062,7 +1188,7 @@
             <div class="cert-body">
               <div class="cert-issuer-row">
                 <span class="cert-issuer-brand">
-                  <img src="assets/logos/harvard.svg" alt="Harvard University" width="22" height="22">
+                  <img src="assets/logos/harvard.webp" class="neon-red" alt="Harvard University" width="22" height="22">
                   <span data-i18n="cert.2.issuer">Harvard University</span>
                 </span>
                 <span class="cert-date" data-i18n="cert.2.date">2026 (Mehr 1404)</span>
@@ -1104,7 +1230,7 @@
             <div class="cert-body">
               <div class="cert-issuer-row">
                 <span class="cert-issuer-brand">
-                  <img src="assets/logos/harvard.svg" alt="Harvard University" width="22" height="22">
+                  <img src="assets/logos/harvard.webp" class="neon-red" alt="Harvard University" width="22" height="22">
                   <span data-i18n="cert.3.issuer">Harvard University</span>
                 </span>
                 <span class="cert-date" data-i18n="cert.3.date">2025 (Tir 1403)</span>
@@ -1277,10 +1403,8 @@
             <h2 id="contact-heading" class="section-title" data-i18n="contact.title">Let's Build Intelligent Systems
             </h2>
             <div class="loc-group" style="margin-top: 14px;">
-              <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
-                  data-i18n="loc.isfahan">Isfahan</span></span>
-              <span class="loc-pill"><img src="assets/logos/tech/loc-iran.svg" alt="" width="14" height="14"><span
-                  data-i18n="loc.tehran">Tehran</span></span>
+              <span class="loc-pill"><span data-i18n="loc.isfahan">Isfahan</span></span>
+              <span class="loc-pill"><span data-i18n="loc.tehran">Tehran</span></span>
               <span class="loc-pill"><img src="assets/logos/tech/loc-germany.svg" alt="" width="14" height="14"><span
                   data-i18n="loc.germany">Germany (Remote)</span></span>
             </div>
@@ -1342,18 +1466,18 @@
         <div class="footer-affiliations" aria-label="Affiliated companies and universities">
           <img src="assets/logos/university-of-isfahan.webp" alt="University of Isfahan" class="uni-neon-mini"
             width="48" height="48" loading="lazy">
-          <span class="brand-mark-box sm"><img src="assets/logos/hamkaran.webp" alt="Hamkaran System" width="26"
-              height="26" loading="lazy"></span>
-          <span class="brand-mark-box sm"><img src="assets/logos/aivecto.webp" alt="AIVecto" width="26" height="26"
-              loading="lazy"></span>
-          <span class="brand-mark-box sm light-pill"><img src="assets/logos/footballit.webp" alt="Footballit" width="26"
-              height="26" loading="lazy"></span>
-          <span class="brand-mark-box sm"><img src="assets/logos/kibehtar.webp" alt="KiBehtar" width="26" height="26"
-              loading="lazy"></span>
-          <span class="brand-mark-box sm"><img src="assets/logos/harvard.svg" alt="Harvard University" width="26"
-              height="26" loading="lazy"></span>
-          <span class="brand-mark-box sm"><img src="assets/logos/sharif.svg" alt="Sharif University of Technology"
+          <span class="brand-mark-box sm neon-red"><img src="assets/logos/hamkaran.webp" alt="Hamkaran System"
               width="26" height="26" loading="lazy"></span>
+          <span class="brand-mark-box sm neon-orange"><img src="assets/logos/aivecto.webp" alt="AIVecto" width="26"
+              height="26" loading="lazy"></span>
+          <span class="brand-mark-box sm light-pill neon-darkblue"><img src="assets/logos/footballit.webp"
+              alt="Footballit" width="26" height="26" loading="lazy"></span>
+          <span class="brand-mark-box sm neon-purple"><img src="assets/logos/kibehtar.webp" alt="KiBehtar" width="26"
+              height="26" loading="lazy"></span>
+          <span class="brand-mark-box sm neon-red"><img src="assets/logos/harvard.webp" alt="Harvard University"
+              width="26" height="26" loading="lazy"></span>
+          <span class="brand-mark-box sm neon-white"><img src="assets/logos/sharif.svg"
+              alt="Sharif University of Technology" width="26" height="26" loading="lazy"></span>
         </div>
 
         <div class="hero-cta-row">
@@ -1371,12 +1495,34 @@
       </div>
 
       <div class="footer-bottom">
-        <p data-i18n="footer.copy">Designed &amp; Engineered by Amir Mahdi Davoudi · 2027 Edition (100% Local
-          Self-Hosted)</p>
-        <a href="#hero" class="cert-link" data-i18n="footer.top">Back to Top ↑</a>
+        <p data-i18n="footer.copy">Designed &amp; Engineered by Amir Mahdi Davoudi · 2027 Edition</p>
+        <a href="#hero" class="back-to-top-btn" aria-label="Back to top">
+          <span data-i18n="footer.top">Back to Top</span>
+          <span class="top-arrow-orb" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="19" x2="12" y2="5" />
+              <polyline points="5 12 12 5 19 12" />
+            </svg>
+          </span>
+        </a>
       </div>
     </div>
   </footer>
+
+  <!-- Floating Scroll-Progress Back-to-Top Button -->
+  <button type="button" id="floatingTopBtn" class="floating-top-btn" aria-label="Scroll back to top"
+    title="Back to Top">
+    <svg class="floating-top-ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="ring-track" cx="24" cy="24" r="21" />
+      <circle class="ring-fill" id="scrollRingFill" cx="24" cy="24" r="21" />
+    </svg>
+    <svg class="floating-top-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="12" y1="19" x2="12" y2="5" />
+      <polyline points="5 12 12 5 19 12" />
+    </svg>
+  </button>
 
   <!-- ==================== MODAL / LIGHTBOX ==================== -->
   <div class="modal-backdrop" id="appModal" role="dialog" aria-modal="true" aria-hidden="true"

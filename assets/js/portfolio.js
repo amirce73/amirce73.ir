@@ -281,11 +281,12 @@
     "hero.name": "امیرمهدی داودی",
     "hero.stmt1": "مهندس نرم‌افزار در <strong class=\"co-name\">همکاران سیستم</strong> (بک‌اند — <strong class=\"skill\">.NET</strong> / <strong class=\"skill\">C#</strong>).",
     "hero.stmt2": "مهندس هوش مصنوعی (<strong class=\"skill\">OpenCV</strong>) در شرکت آلمانی <strong class=\"co-name\">AIVecto</strong>.",
+    "hero.stmt4": "دانشجوی <strong class=\"skill\">مهندسی کامپیوتر</strong> در <strong class=\"co-name\">دانشگاه اصفهان</strong> هستم.",
     "hero.stmt3": "دارای مدارک معتبر از <strong class=\"co-name\">دانشگاه هاروارد</strong> و <strong class=\"co-name\">دانشگاه صنعتی شریف</strong>.",
     "hero.ctaProjects": "مشاهده پروژه‌ها",
     "hero.ctaExperience": "سوابق کامل",
     "hero.careerHead": "سوابق شغلی فعال · نمای سریع",
-    "hero.careerAll": "جزئیات ↓",
+    "hero.careerAll": "مشاهده جزئیات",
 
     "loc.isfahan": "اصفهان",
     "loc.tehran": "تهران",
@@ -445,8 +446,8 @@
     "contact.copy": "کپی ایمیل",
     "contact.copied": "کپی شد ✓",
     "contact.call": "تماس",
-    "footer.copy": "طراحی و توسعه توسط امیرمهدی داودی · نسخه ۲۰۲۷ (۱۰۰٪ محلی و بدون وابستگی خارجی)",
-    "footer.top": "بالای صفحه ↑"
+    "footer.copy": "طراحی و توسعه توسط امیرمهدی داودی · نسخه ۲۰۲۷",
+    "footer.top": "بازگشت به بالا"
   };
 
   // Capture default English text & HTML templates cleanly
@@ -497,6 +498,9 @@
     if (lbl) lbl.textContent = currentLang === "fa" ? "EN" : "فارسی";
     localStorage.setItem("amirce73_lang", currentLang);
     resetTypedPhrase();
+    if (typeof syncNavSlider === "function") {
+      requestAnimationFrame(() => syncNavSlider());
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -675,11 +679,77 @@
   }
 
   /* ------------------------------------------------------------------------
-     7. MOBILE MENU, ACTIVE NAV TRACKER & PROGRESSIVE TIMELINE LINE
+     7. FLOATING COMMAND NAVBAR, MAGNETIC SLIDER, ACTIVE TRACKER & PROGRESS
      ------------------------------------------------------------------------ */
+  const siteHeader = document.getElementById("siteHeader");
+  const navProgressFill = document.getElementById("navProgressFill");
+  const navSlider = document.getElementById("navSlider");
+  const navContactCta = document.getElementById("navContactCta");
   const menuToggle = document.getElementById("menuToggle");
   const navLinksContainer = document.getElementById("navLinks");
   const navLinks = document.querySelectorAll(".nav-link");
+  let hoveredNavLink = null;
+
+  function moveNavSliderTo(linkEl) {
+    if (!navSlider || !navLinksContainer) return;
+    if (!linkEl || window.innerWidth <= 1020 || linkEl.offsetParent === null) {
+      navSlider.classList.remove("visible");
+      return;
+    }
+    const dockRect = navLinksContainer.getBoundingClientRect();
+    const linkRect = linkEl.getBoundingClientRect();
+    const offsetX = linkRect.left - dockRect.left;
+    navSlider.style.width = `${Math.round(linkRect.width)}px`;
+    navSlider.style.transform = `translate3d(${Math.round(offsetX)}px, 0, 0)`;
+    navSlider.classList.add("visible");
+  }
+
+  function syncNavSlider() {
+    if (hoveredNavLink) {
+      moveNavSliderTo(hoveredNavLink);
+      return;
+    }
+    const activeLink = navLinksContainer ? navLinksContainer.querySelector(".nav-link.active") : null;
+    if (activeLink && activeLink.offsetParent !== null) {
+      moveNavSliderTo(activeLink);
+    } else if (navSlider) {
+      navSlider.classList.remove("visible");
+    }
+  }
+
+  if (navLinksContainer && navSlider) {
+    navLinks.forEach((link) => {
+      link.addEventListener("mouseenter", () => {
+        hoveredNavLink = link;
+        moveNavSliderTo(link);
+      });
+      link.addEventListener("focus", () => {
+        hoveredNavLink = link;
+        moveNavSliderTo(link);
+      });
+    });
+
+    navLinksContainer.addEventListener("mouseleave", () => {
+      hoveredNavLink = null;
+      syncNavSlider();
+    });
+
+    navLinksContainer.addEventListener("focusout", (e) => {
+      if (!navLinksContainer.contains(e.relatedTarget)) {
+        hoveredNavLink = null;
+        syncNavSlider();
+      }
+    });
+
+    window.addEventListener("resize", () => {
+      hoveredNavLink = null;
+      syncNavSlider();
+    }, { passive: true });
+
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(() => syncNavSlider());
+    }
+  }
 
   function closeMobileMenu() {
     if (!navLinksContainer || !menuToggle) return;
@@ -707,8 +777,29 @@
   const sections = Array.from(document.querySelectorAll("main section[id]"));
   const timelineEl = document.getElementById("expTimeline");
   const timelineProg = document.getElementById("timelineProgress");
+  const floatingTopBtn = document.getElementById("floatingTopBtn");
+  const scrollRingFill = document.getElementById("scrollRingFill");
+  const RING_CIRCUMFERENCE = 2 * Math.PI * 21;
+
+  if (floatingTopBtn) {
+    floatingTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
+    });
+  }
 
   function onScroll() {
+    const scrollTop = window.scrollY || document.documentElement.scrollTop;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docHeight > 0 ? Math.min(1, Math.max(0, scrollTop / docHeight)) : 0;
+
+    if (siteHeader) {
+      siteHeader.classList.toggle("scrolled", scrollTop > 24);
+    }
+
+    if (navProgressFill) {
+      navProgressFill.style.width = `${(pct * 100).toFixed(2)}%`;
+    }
+
     let activeId = "hero";
     for (const sec of sections) {
       if (sec.getBoundingClientRect().top <= 145) {
@@ -718,12 +809,23 @@
     navLinks.forEach((link) => {
       link.classList.toggle("active", link.getAttribute("href") === `#${activeId}`);
     });
+    if (navContactCta) {
+      navContactCta.classList.toggle("active", activeId === "contact");
+    }
+    syncNavSlider();
 
     if (timelineEl && timelineProg) {
       const rect = timelineEl.getBoundingClientRect();
       const vh = window.innerHeight || 800;
       const ratio = Math.min(1, Math.max(0, (vh * 0.72 - rect.top) / Math.max(rect.height, 1)));
       timelineProg.style.height = `${Math.round(ratio * 100)}%`;
+    }
+
+    if (floatingTopBtn) {
+      floatingTopBtn.classList.toggle("show", scrollTop > 420);
+      if (scrollRingFill) {
+        scrollRingFill.style.strokeDashoffset = String(RING_CIRCUMFERENCE * (1 - pct));
+      }
     }
   }
 
